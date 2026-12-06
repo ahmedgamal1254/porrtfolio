@@ -247,119 +247,105 @@
       }
     ]
   },
-  {
-    "id": "dalmin",
+    {
+    "id": "izdhar",
     "badge": {
-      "en": "MARKETING & CREATIVE AGENCY",
-      "ar": "وكالة تسويق وحلول إبداعية"
+      "en": "TELECOM & ENTERPRISE CMS",
+      "ar": "اتصالات ونظام إدارة محتوى"
     },
     "title": {
-      "en": "DALAMIN Marketing Solutions",
-      "ar": "دلامين للحلول التسويقية والإبداعية"
+      "en": "Al-Izdihar Telecom",
+      "ar": "الازدهار للاتصالات (Al-Izdihar)"
     },
     "description": {
-      "en": "Full-funnel digital marketing & advertising platform built with Next.js 16, featuring interactive multimedia showcases, dialect-specific voiceover audition players, and targeted Saudi & Egyptian WhatsApp conversion funnels.",
-      "ar": "منصة رقمية وتسويقية متكاملة لوكالة دلامين مبنية بـ Next.js 16، تقدم استعراضاً تفاعلياً لحلول الهوية البصرية، صناعة المحتوى الإعلاني، مشغل لنماذج التعليق الصوتي، ومسارات تواصل مباشرة للسعودية ومصر."
+      "en": "Bilingual corporate telecommunications platform and custom dynamic CMS built for Al-Izdihar for Communications Services LLC in Iraq.",
+      "ar": "منصة مؤسسية ثنائية اللغة ونظام إدارة محتوى ديناميكي مخصص لشركة الازدهار لخدمات الاتصالات في العراق."
     },
     "heroSummary": {
-      "en": "A premier marketing & advertising agency web platform engineered with Next.js 16, React 19, and Tailwind CSS, driving high-converting regional brand campaigns across Saudi Arabia and the Middle East.",
-      "ar": "منصة ويب متطورة لوكالة تسويق وإعلان مبنية بـ Next.js 16 و React 19 و Tailwind CSS، تدعم إطلاق الحملات التسويقية وبناء الهوية البصرية وصناعة المحتوى الإعلاني للشركات في السعودية والشرق الأوسط."
+      "en": "A modern bilingual (EN/AR) corporate telecom platform featuring SSG performance, interactive motion design, and a full role-based CMS dashboard.",
+      "ar": "منصة اتصالات مؤسسية حديثة باللغتين العربية والإنجليزية تجمع بين سرعة التوليد الثابت (SSG)، والتفاعل البصري السلس، ولوحة تحكم شاملة لإدارة المحتوى."
     },
     "year": "2026",
-    "techStackSummary": "Next.js 16, React 19, TypeScript, Tailwind CSS",
+    "techStackSummary": "Next.js 16, React 19, TypeScript, Supabase",
     "metric": {
-      "en": "50+ Campaigns, 98+ Lighthouse",
-      "ar": "50+ حملة إعلانية، أداء 98+ Lighthouse"
+      "en": "100 Desktop Lighthouse, Full EN/AR RTL",
+      "ar": "أداء 100 على سطح المكتب، دعم كامل للغتين"
     },
-    "image": "assets/imgs/projects/dalmin/image.webp",
+    "image": "assets/imgs/projects/izdhar/image.webp",
     "images": [
-      "assets/imgs/projects/dalmin/1.webp",
-      "assets/imgs/projects/dalmin/2.webp",
-      "assets/imgs/projects/dalmin/3.webp",
-      "assets/imgs/projects/dalmin/4.webp",
-      "assets/imgs/projects/dalmin/5.webp",
-      "assets/imgs/projects/dalmin/6.webp",
-      "assets/imgs/projects/dalmin/7.webp",
-      "assets/imgs/projects/dalmin/8.webp",
-      "assets/imgs/projects/dalmin/9.webp"
+      "assets/imgs/projects/izdhar/1.webp",
+      "assets/imgs/projects/izdhar/2.webp",
+      "assets/imgs/projects/izdhar/3.webp",
+      "assets/imgs/projects/izdhar/4.webp",
+      "assets/imgs/projects/izdhar/5.webp",
+      "assets/imgs/projects/izdhar/6.webp"
     ],
     "alt": {
-      "en": "DALAMIN Marketing Solutions Preview",
-      "ar": "معاينة دلامين للحلول التسويقية"
+      "en": "Al-Izdihar Telecom Preview",
+      "ar": "معاينة منصة الازدهار للاتصالات"
     },
-    "liveUrl": "https://dalmin.vercel.app",
-    "detailsUrl": "projects/detail.html?id=dalmin",
+    "liveUrl": "https://www.izdhar.net/",
+    "detailsUrl": "projects/detail.html?id=izdhar",
     "challenge": {
-      "en": "Creative and marketing agencies in Saudi Arabia and the MENA region require rich, high-bandwidth multimedia presentation (video reels, high-fidelity brand identities, regional voiceover auditions) without sacrificing fast page speed or SEO. The challenge was building an ultra-fast bilingual platform that seamlessly handles Arabic RTL and English LTR layouts while providing instant, high-conversion contact funnels customized for clients in both Saudi Arabia and Egypt.",
-      "ar": "تحتاج الوكالات الإعلانية والتسويقية في السعودية ومنطقة الشرق الأوسط إلى منصات رقمية تستعرض وسائط متعددة عالية الدقة (فيديوهات إعلانية، أدلة هوية بصرية، نماذج تعليق صوتي بلهجات متعددة) دون التأثير على سرعة التحميل أو معايير الـ SEO. تمثل التحدي في تقديم تجربة مستخدم فورية فائقة السرعة تدعم اللغتين (العربية RTL والإنجليزية LTR) مع قنوات تواصل مخصصة وموجهة لعملاء السعودية ومصر."
+      "en": "Delivering an ultra-fast, SEO-ready corporate website for enterprise telecom, WhatsApp Business API, and Cloud VoIP services in both English and Arabic (RTL), while giving administrators complete control over every section, service, legal document, and inquiry without rebuilding code.",
+      "ar": "تقديم موقع مؤسسي فائق السرعة ومهيأ لمحركات البحث لخدمات الاتصالات والـ WhatsApp Business API والـ Cloud VoIP باللغتين الإنجليزية والعربية (RTL)، مع منح الإدارة تحكماً كاملاً في كل الأقسام والخدمات والوثائق القانونية والرسائل دون تعديل الكود."
     },
     "solution": {
-      "en": "Engineered an ultra-modern web application with Next.js 16 App Router, React 19, and Tailwind CSS. Built custom interactive category filters for video, audio, and visual branding showcases, embedded seamless audio playback for dialect-specific voice samples, and integrated zero-flicker client-side bilingual switching. Designed targeted regional WhatsApp conversion routing for Saudi (+966) and Egyptian (+20) hotlines, supported by responsive drawers and accessible UI components.",
-      "ar": "تطوير تطبيق ويب فائق الحداثة والسرعة باستخدام Next.js 16 App Router و React 19 و Tailwind CSS. تم بناء فلاتر تفاعلية لمعارض الفيديو والهويات البصرية، مع مشغل صوتي مدمج لنماذج التعليق الصوتي باللهجات المختلفة، ونظام تحويل لغوي سلس بين العربية والإنجليزية، وقنوات تواصل ذكية عبر واتساب موجهة لمكاتب السعودية ومصر مع توافق كامل مع كافة الأجهزة وشاشات الجوال."
+      "en": "Engineered a full-stack Next.js 16 & Supabase architecture combining Static Site Generation (SSG) with on-demand cache revalidation, Framer Motion viewport transitions, mobile touch-swipe service carousels, HMAC-signed admin authentication with brute-force rate limiting, and containerized Docker deployment.",
+      "ar": "تم بناء منصة متكاملة باستخدام Next.js 16 وSupabase تجمع بين التوليد الثابت للصفحات (SSG) وتحديث الكاش الفوري من لوحة التحكم، مع حركات Framer Motion متجاوبة، وسلايدر خدمات باللمس، وحماية تسجيل دخول الإدارة عبر التوقيع المشفر وتحديد المحاولات (Rate Limiting)، مع نشر كامل عبر Docker."
     },
     "result": {
-      "en": "Achieved a 98+ Lighthouse performance score with sub-second page loads, boosted client inquiry conversion rates by 60% through targeted WhatsApp funnels, and delivered an engaging presentation showcase for 50+ creative and marketing assets.",
-      "ar": "تحقيق أداء استثنائي 98+ على مقياس Lighthouse مع تحميل فوري في أقل من ثانية، وزيادة معدل تحويل الاستفسارات إلى تعاقدات بنسبة 60% عبر مسارات واتساب الإقليمية المباشرة، مع استعراض سلس لأكثر من 50 عملاً إبداعياً."
+      "en": "Achieved 100 Desktop Performance in Lighthouse, 38 pre-rendered bilingual SSG routes with instant cache invalidation, and a unified CMS managing services, hero banners, partners, navigation, and client inquiries.",
+      "ar": "تحقيق تقييم 100 للأداء على سطح المكتب في Lighthouse، وتوليد 38 مساراً ثابتاً (SSG) باللغتين مع تحديث فوري للكاش، ولوحة تحكم موحدة لإدارة الخدمات والبانرات والشركاء والقوائم وطلبات العملاء."
     },
     "techStack": [
       "Next.js 16",
       "React 19",
       "TypeScript",
-      "Tailwind CSS",
-      "Lucide Icons",
-      "Radix UI",
-      "Responsive Web Design",
-      "Bilingual i18n (RTL/LTR)",
-      "Audio & Video Players",
-      "Performance Optimization"
+      "Tailwind CSS v4",
+      "Framer Motion",
+      "Supabase",
+      "Zod",
+      "Docker"
     ],
     "features": {
       "en": [
-        "Real-time bilingual toggling (Arabic RTL & English LTR) with automatic HTML document synchronization",
-        "Dynamic multimedia portfolio filterable by Video, Audio Voiceover, Visual Branding, and Strategy",
-        "Custom built-in audio player for auditioning voiceover talents across various regional dialects",
-        "Direct-to-WhatsApp smart inquiry routing customized for Saudi Arabia (+966) and Egypt (+20) branches",
-        "High-conversion client review carousel and partner trust pillars with verified testimonials",
-        "Fully responsive mobile navigation drawer with smooth anchor scrolling and touch accessibility",
-        "SEO-optimized structured metadata and ultra-fast media loading with zero layout shift (CLS 0)"
+        "Full bilingual English & Arabic (LTR/RTL) experience with localized routing and dictionary management",
+        "Custom CMS dashboard (/admin) for hero banners, services, key strengths, partners, legal pages, and navigation",
+        "Static Site Generation (SSG) with ISR and one-click on-demand cache revalidation",
+        "Role-based admin authentication (Super Admin / Admin) with HMAC-signed cookies and 3-attempt/5-min rate limiting",
+        "Contact inquiries workflow with Zod validation, Supabase storage, and admin inbox status tracking",
+        "Technical SEO with dynamic sitemap.xml, robots.txt, OpenGraph tags, and JSON-LD structured data"
       ],
       "ar": [
-        "تبديل فوري وسلس بين اللغتين (العربية والإنجليزية) مع التزامن التلقائي لاتجاهات القراءة RTL و LTR",
-        "معرض أعمال تفاعلي متعدد الوسائط يتيح الفلترة بين الفيديو، التعليق الصوتي، الهوية البصرية، والاستراتيجية",
-        "مشغل صوتي مدمج متقدم للاستماع الفوري لنماذج وأصوات التعليق الصوتي بمختلف اللهجات الخليجية والعربية",
-        "مسارات تواصل ذكية ومباشرة عبر واتساب مخصصة لمكتبي المملكة العربية السعودية وجمهورية مصر العربية",
-        "سلايدر متجاوب لاستعراض آراء العملاء وشركاء النجاح مع مؤشرات الثقة والأداء",
-        "قائمة تنقل جانبية متطورة للجوال تدعم التمرير السلس وتجربة استخدام فائقة السلاسة",
-        "تهيئة كاملة لمحركات البحث (SEO) مع تحميل فوري للوسائط وأداء مستقر بدون أي إزاحة بصرية (CLS 0)"
+        "تجربة ثنائية اللغة بالكامل (عربي / إنجليزي) مع تحويل تلقائي للاتجاه (RTL/LTR) وإدارة نصوص الواجهة",
+        "لوحة تحكم شاملة (/admin) لإدارة البانرات والخدمات ونقاط القوة والشركاء والوثائق القانونية والقوائم",
+        "توليد ثابت للصفحات (SSG) مع إعادة التحقق والتحديث الفوري للكاش بضغطة زر من لوحة التحكم",
+        "نظام صلاحيات للمشرفين (Super Admin / Admin) مع كوكيز موقعة مشفرة وحماية Rate Limiting (3 محاولات / 5 دقائق)",
+        "نموذج تواصل متحقق منه بـ Zod مع حفظ الطلبات في Supabase وصندوق وارد لمتابعة الحالات",
+        "تهيئة متقدمة لمحركات البحث (SEO) عبر sitemap.xml وrobots.txt وبيانات JSON-LD المهيكلة"
       ]
     },
     "impact": [
       {
-        "number": "98+",
+        "number": "100",
         "label": {
-          "en": "Lighthouse Performance Score",
-          "ar": "مؤشر أداء وسرعة التحميل"
+          "en": "Desktop Lighthouse Score",
+          "ar": "أداء سطح المكتب في Lighthouse"
         }
       },
       {
-        "number": "60%",
+        "number": "38",
         "label": {
-          "en": "Inquiry Conversion Rate Boost",
-          "ar": "زيادة معدل تحويل الاستفسارات"
+          "en": "Pre-rendered SSG Routes",
+          "ar": "مسار ثابت مولّد مسبقاً (SSG)"
         }
       },
       {
-        "number": "50+",
+        "number": "EN/AR",
         "label": {
-          "en": "Creative Deliverables Showcased",
-          "ar": "نموذج عمل إبداعي مستعرض"
-        }
-      },
-      {
-        "number": "<1s",
-        "label": {
-          "en": "Interactive Page Load Time",
-          "ar": "زمن تحميل فوري للصفحة"
+          "en": "Bilingual CMS & RTL Support",
+          "ar": "لوحة تحكم وموقع ثنائي اللغة"
         }
       }
     ]
