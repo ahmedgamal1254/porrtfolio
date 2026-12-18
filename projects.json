@@ -1,4 +1,5 @@
 [
+  
   {
     "id": "kenzi",
     "badge": {
@@ -129,6 +130,119 @@
         "number": "99.9%",
         "label": {
           "en": "System Uptime",
+          "ar": "استقرار وجاهزية النظام"
+        }
+      }
+    ]
+  },
+  {
+    "id": "beeto",
+    "badge": {
+      "en": "CLEANING & ECO-COMMERCE",
+      "ar": "منظفات وإعادة تدوير"
+    },
+    "title": {
+      "en": "Beeto",
+      "ar": "بيتو (Beeto)"
+    },
+    "description": {
+      "en": "Specialized platform for cleaning supplies, custom chemical mixture formulas, and a smart used cooking oil exchange recycling rewards system.",
+      "ar": "منصة متخصصة لبيع أدوات التنظيف، وتركيب خلطات التنظيف المخصصة، مع نظام ذكي لاستبدال زيوت الطعام المستعملة بمكافآت."
+    },
+    "heroSummary": {
+      "en": "An innovative commerce and recycling ecosystem combining cleaning supplies retail, custom mixture formulation, and used oil collection logistics.",
+      "ar": "منصة رقمية رائدة تجمع بين تجارة منظفات ومعدات النظافة، وتحضير الخلطات المخصصة، وإدارة منظومة استبدال زيوت الطعام المستعملة بيئياً."
+    },
+    "year": "2026",
+    "techStackSummary": "Laravel, React, MySQL, REST API",
+    "metric": {
+      "en": "15k+ Liters Recycled, 5k+ Orders",
+      "ar": "15k+ لتر زيت مستبدل، 5000+ طلب"
+    },
+    "image": "assets/imgs/projects/beeto/image.webp",
+    "images": [
+      "assets/imgs/projects/beeto/1.webp",
+      "assets/imgs/projects/beeto/2.webp",
+      "assets/imgs/projects/beeto/3.webp",
+      "assets/imgs/projects/beeto/4.webp",
+      "assets/imgs/projects/beeto/5.webp",
+      "assets/imgs/projects/beeto/6.webp",
+      "assets/imgs/projects/beeto/7.webp",
+      "assets/imgs/projects/beeto/8.webp",
+      "assets/imgs/projects/beeto/9.webp",
+      "assets/imgs/projects/beeto/10.webp",
+      "assets/imgs/projects/beeto/11.webp",
+      "assets/imgs/projects/beeto/12.webp",
+      "assets/imgs/projects/beeto/13.webp",
+      "assets/imgs/projects/beeto/14.webp",
+      "assets/imgs/projects/beeto/15.webp",
+      "assets/imgs/projects/beeto/16.webp",
+      "assets/imgs/projects/beeto/17.webp",
+      "assets/imgs/projects/beeto/18.webp"
+    ],
+    "alt": {
+      "en": "Beeto Preview",
+      "ar": "معاينة بيتو"
+    },
+    "liveUrl": "https://beeto.ahmedgamal.de",
+    "detailsUrl": "projects/detail.html?id=beeto",
+    "challenge": {
+      "en": "Building a unified commerce platform capable of handling regular retail orders for cleaning supplies, while simultaneously orchestrating reverse-logistics for collecting used cooking oil from households and calculating dynamic custom cleaning chemical mixtures.",
+      "ar": "بناء منصة متكاملة قادرة على إدارة مبيعات أدوات ومواد التنظيف، إلى جانب إدارة الخدمات اللوجستية العكسية لجمع واستبدال زيوت الطعام المستعملة من المنازل، وتوفير نظام مرن لحساب وتجهيز خلطات المنظفات حسب رغبة العميل."
+    },
+    "solution": {
+      "en": "Architected a full-featured Laravel & React system featuring a used-oil recycling rewards engine (points & cash payouts), interactive custom cleaning mixture builder with ratio auto-calculation, driver pickup scheduling, and comprehensive order and inventory management.",
+      "ar": "تم تطوير منصة متقدمة بـ Laravel و React تدعم نظام مكافآت ونقاط لاستبدال الزيوت المستعملة، ومحرك تفاعلي لحساب نسب وتركيب خلطات التنظيف، مع جدولة مواعيد استلام الشحنات وتعيين خطوط سير للمناديب، وإدارة متكاملة للمخزون والطلبات."
+    },
+    "result": {
+      "en": "15,000+ liters of used cooking oil successfully recycled, 35% higher customer retention through personalized cleaning mixtures, and 99.9% system reliability.",
+      "ar": "إعادة تدوير أكثر من 15,000 لتر من زيوت الطعام المستعملة، وزيادة ولاء وتكرار طلبات العملاء بنسبة 35% بفضل خدمة الخلطات المخصصة، مع كفاءة واستقرار بنسبة 99.9%."
+    },
+    "techStack": [
+      "Laravel",
+      "React",
+      "MySQL",
+      "Tailwind CSS",
+      "RESTful API",
+      "Payment Gateways"
+    ],
+    "features": {
+      "en": [
+        "Used cooking oil exchange system with automated wallet rewards",
+        "Interactive custom cleaning mixture builder & ratio calculator",
+        "Comprehensive store for cleaning tools, detergents, and chemicals",
+        "Automated pickup dispatching and route scheduling for drivers",
+        "Customer loyalty program with points-to-discounts conversion",
+        "Real-time order tracking and inventory alert system"
+      ],
+      "ar": [
+        "نظام متكامل لطلب استبدال زيت الطعام المستعمل بمكافآت ونقاط",
+        "محرك تفاعلي لتركيب وحساب نسب خلطات المنظفات والتعقيم المخصصة",
+        "متجر شامل لأدوات ومنتجات التنظيف المنزلية والمؤسسية",
+        "جدولة مواعيد الاستلام وتعيين خطوط سير المناديب آلياً",
+        "محفظة ولاء للعملاء لتحويل النقاط إلى خصومات أو مستحقات نقدية",
+        "تتبع فوري لمراحل الطلبات وإدارة متقدمة لمخزون المستودعات"
+      ]
+    },
+    "impact": [
+      {
+        "number": "15k+ L",
+        "label": {
+          "en": "Used Oil Recycled",
+          "ar": "لتر زيت مستبدل ومدور"
+        }
+      },
+      {
+        "number": "35%",
+        "label": {
+          "en": "Repeat Order Rate",
+          "ar": "زيادة في تكرار الطلبات"
+        }
+      },
+      {
+        "number": "99.9%",
+        "label": {
+          "en": "Platform Uptime",
           "ar": "استقرار وجاهزية النظام"
         }
       }
@@ -351,114 +465,113 @@
     ]
   },
   {
-    "id": "beeto",
+    "id": "altaibon",
     "badge": {
-      "en": "CLEANING & ECO-COMMERCE",
-      "ar": "منظفات وإعادة تدوير"
+      "en": "CORPORATE & PRODUCT CATALOG",
+      "ar": "موقع مؤسسي وكتالوج منتجات"
     },
     "title": {
-      "en": "Beeto",
-      "ar": "بيتو (Beeto)"
+      "en": "ALTAIBOON Group — Sanitary Ware & Bath Systems",
+      "ar": "مجموعة الطيبون"
     },
     "description": {
-      "en": "Specialized platform for cleaning supplies, custom chemical mixture formulas, and a smart used cooking oil exchange recycling rewards system.",
-      "ar": "منصة متخصصة لبيع أدوات التنظيف، وتركيب خلطات التنظيف المخصصة، مع نظام ذكي لاستبدال زيوت الطعام المستعملة بمكافآت."
+      "en": "Bilingual architectural sanitary ware and European bath systems platform for ALTAIBOON Group in Iraq, featuring product catalogs, global brand showcases, landmark project portfolios, and showroom locators.",
+      "ar": "منصة ثنائية اللغة لشركة مجموعة الطيبون في العراق لتجارة المواد الصحية وتجهيزات الحمامات المعمارية، تضم كتالوج المنتجات واستعراض الوكالات الأوروبية والمشاريع المنفذة ومعارض العرض."
     },
     "heroSummary": {
-      "en": "An innovative commerce and recycling ecosystem combining cleaning supplies retail, custom mixture formulation, and used oil collection logistics.",
-      "ar": "منصة رقمية رائدة تجمع بين تجارة منظفات ومعدات النظافة، وتحضير الخلطات المخصصة، وإدارة منظومة استبدال زيوت الطعام المستعملة بيئياً."
+      "en": "A refined bilingual (Arabic/English) Next.js web platform for ALTAIBOON Group, Iraq's authorized partner since 1990 for Ideal Standard and 10+ leading European sanitary ware and architectural plumbing brands.",
+      "ar": "منصة ويب متطورة ثنائية اللغة (العربية والإنجليزية) مبنية بـ Next.js لشركة مجموعة الطيبون، الوكيل الحصري والمعتمد في العراق منذ عام 1990 لأرقى الوكالات الأوروبية في الأدوات الصحية وأنظمة التأسيس المعمارية."
     },
     "year": "2026",
-    "techStackSummary": "Laravel, React, MySQL, REST API",
+    "techStackSummary": "Next.js, TypeScript, Tailwind CSS, Bilingual RTL/LTR",
     "metric": {
-      "en": "15k+ Liters Recycled, 5k+ Orders",
-      "ar": "15k+ لتر زيت مستبدل، 5000+ طلب"
+      "en": "10+ Global Brands, Since 1990",
+      "ar": "10+ وكالات عالمية، منذ 1990"
     },
-    "image": "assets/imgs/projects/beeto/image.webp",
+    "image": "assets/imgs/projects/altaibon/image.webp",
     "images": [
-      "assets/imgs/projects/beeto/1.webp",
-      "assets/imgs/projects/beeto/2.webp",
-      "assets/imgs/projects/beeto/3.webp",
-      "assets/imgs/projects/beeto/4.webp",
-      "assets/imgs/projects/beeto/5.webp",
-      "assets/imgs/projects/beeto/6.webp",
-      "assets/imgs/projects/beeto/7.webp",
-      "assets/imgs/projects/beeto/8.webp",
-      "assets/imgs/projects/beeto/9.webp",
-      "assets/imgs/projects/beeto/10.webp",
-      "assets/imgs/projects/beeto/11.webp",
-      "assets/imgs/projects/beeto/12.webp",
-      "assets/imgs/projects/beeto/13.webp",
-      "assets/imgs/projects/beeto/14.webp",
-      "assets/imgs/projects/beeto/15.webp",
-      "assets/imgs/projects/beeto/16.webp",
-      "assets/imgs/projects/beeto/17.webp",
-      "assets/imgs/projects/beeto/18.webp"
+      "assets/imgs/projects/altaibon/1.webp",
+      "assets/imgs/projects/altaibon/2.webp",
+      "assets/imgs/projects/altaibon/3.webp",
+      "assets/imgs/projects/altaibon/4.webp",
+      "assets/imgs/projects/altaibon/5.webp",
+      "assets/imgs/projects/altaibon/6.webp",
+      "assets/imgs/projects/altaibon/7.webp",
+      "assets/imgs/projects/altaibon/8.webp"
     ],
     "alt": {
-      "en": "Beeto Preview",
-      "ar": "معاينة بيتو"
+      "en": "ALTAIBOON Group Website Preview",
+      "ar": "معاينة موقع شركة مجموعة الطيبون"
     },
-    "liveUrl": "https://beeto.ahmedgamal.de",
-    "detailsUrl": "projects/detail.html?id=beeto",
+    "liveUrl": "https://altaibon.sumt.net/ar",
+    "detailsUrl": "projects/detail.html?id=altaibon",
     "challenge": {
-      "en": "Building a unified commerce platform capable of handling regular retail orders for cleaning supplies, while simultaneously orchestrating reverse-logistics for collecting used cooking oil from households and calculating dynamic custom cleaning chemical mixtures.",
-      "ar": "بناء منصة متكاملة قادرة على إدارة مبيعات أدوات ومواد التنظيف، إلى جانب إدارة الخدمات اللوجستية العكسية لجمع واستبدال زيوت الطعام المستعملة من المنازل، وتوفير نظام مرن لحساب وتجهيز خلطات المنظفات حسب رغبة العميل."
+      "en": "Presenting over three decades of heritage alongside a broad catalog of European sanitary ware, concealed plumbing systems, brassware, and landmark hospitality and residential projects in a cohesive, high-speed bilingual experience with seamless Arabic RTL and English LTR parity.",
+      "ar": "تقديم إرث يمتد لأكثر من ثلاثة عقود مع كتالوج واسع من الأدوات الصحية الأوروبية، وأنظمة التأسيس المخفية، والوكالات العالمية، والمشاريع المعمارية الكبرى ضمن تجربة رقمية سريعة ومتناسقة باللغتين العربية (RTL) والإنجليزية (LTR)."
     },
     "solution": {
-      "en": "Architected a full-featured Laravel & React system featuring a used-oil recycling rewards engine (points & cash payouts), interactive custom cleaning mixture builder with ratio auto-calculation, driver pickup scheduling, and comprehensive order and inventory management.",
-      "ar": "تم تطوير منصة متقدمة بـ Laravel و React تدعم نظام مكافآت ونقاط لاستبدال الزيوت المستعملة، ومحرك تفاعلي لحساب نسب وتركيب خلطات التنظيف، مع جدولة مواعيد استلام الشحنات وتعيين خطوط سير للمناديب، وإدارة متكاملة للمخزون والطلبات."
+      "en": "Built a modern, SEO-optimized Next.js application featuring dedicated sections for Product Architecture, Brassware & Systems, Global Brands, Featured Projects, Showrooms, and Company Heritage, paired with responsive layouts, optimized media delivery, and structured OpenGraph metadata.",
+      "ar": "تطوير تطبيق ويب حديث محسن لمحركات البحث باستخدام Next.js يضم أقساماً متكاملة لهندسة المنتجات، الخلاطات والأنظمة المخفية، الوكالات العالمية، المشاريع المميزة، صالات العرض، وتاريخ الشركة، مع تصميم متجاوب وتحسين عرض الوسائط وبيانات OpenGraph."
     },
     "result": {
-      "en": "15,000+ liters of used cooking oil successfully recycled, 35% higher customer retention through personalized cleaning mixtures, and 99.9% system reliability.",
-      "ar": "إعادة تدوير أكثر من 15,000 لتر من زيوت الطعام المستعملة، وزيادة ولاء وتكرار طلبات العملاء بنسبة 35% بفضل خدمة الخلطات المخصصة، مع كفاءة واستقرار بنسبة 99.9%."
+      "en": "Delivered a fast, luxury-aligned digital flagship that showcases ALTAIBOON's exclusive Ideal Standard agency and 10+ global partners, enabling architects, contractors, and clients across Iraq to explore collections and connect with showrooms effortlessly.",
+      "ar": "تقديم واجهة رقمية فاخرة وسريعة تبرز الوكالة الحصرية لـ Ideal Standard وأكثر من 10 شركاء عالميين، مما يسهل على المعماريين والمقاولين والعملاء في العراق استعراض المجموعات والتواصل مع صالات العرض بسلاسة."
     },
     "techStack": [
-      "Laravel",
+      "Next.js",
       "React",
-      "MySQL",
+      "TypeScript",
       "Tailwind CSS",
-      "RESTful API",
-      "Payment Gateways"
+      "Bilingual i18n (AR/EN)",
+      "RTL/LTR Support",
+      "SEO & OpenGraph",
+      "Responsive UI"
     ],
     "features": {
       "en": [
-        "Used cooking oil exchange system with automated wallet rewards",
-        "Interactive custom cleaning mixture builder & ratio calculator",
-        "Comprehensive store for cleaning tools, detergents, and chemicals",
-        "Automated pickup dispatching and route scheduling for drivers",
-        "Customer loyalty program with points-to-discounts conversion",
-        "Real-time order tracking and inventory alert system"
+        "Full bilingual Arabic (RTL) and English (LTR) localization across all pages",
+        "Structured product catalog covering ceramics, brassware, concealed cisterns, and water systems",
+        "Global Brands showcase highlighting Ideal Standard exclusivity and 10+ European partners",
+        "Featured architectural, hospitality, healthcare, and residential project portfolio",
+        "Showrooms directory and direct contact channels for Baghdad and regional agents",
+        "SEO-friendly Next.js SSR/SSG architecture with localized OpenGraph and Twitter metadata"
       ],
       "ar": [
-        "نظام متكامل لطلب استبدال زيت الطعام المستعمل بمكافآت ونقاط",
-        "محرك تفاعلي لتركيب وحساب نسب خلطات المنظفات والتعقيم المخصصة",
-        "متجر شامل لأدوات ومنتجات التنظيف المنزلية والمؤسسية",
-        "جدولة مواعيد الاستلام وتعيين خطوط سير المناديب آلياً",
-        "محفظة ولاء للعملاء لتحويل النقاط إلى خصومات أو مستحقات نقدية",
-        "تتبع فوري لمراحل الطلبات وإدارة متقدمة لمخزون المستودعات"
+        "دعم كامل للغتين العربية (RTL) والإنجليزية (LTR) في جميع صفحات الموقع",
+        "كتالوج منتجات منظم يشمل السيراميك، الخلاطات، الخزانات المخفية، وأنظمة المياه",
+        "استعراض الوكالات العالمية مع إبراز الوكالة الحصرية لـ Ideal Standard وأكثر من 10 شركاء أوروبيين",
+        "معرض للمشاريع المميزة في قطاعات الضيافة والرعاية الصحية والمجمعات السكنية",
+        "دليل صالات العرض وقنوات التواصل المباشر في بغداد والوكلاء في العراق",
+        "بنية Next.js محسنة لمحركات البحث مع بيانات OpenGraph وبطاقات المشاركة المخصصة"
       ]
     },
     "impact": [
       {
-        "number": "15k+ L",
+        "number": "1990",
         "label": {
-          "en": "Used Oil Recycled",
-          "ar": "لتر زيت مستبدل ومدور"
+          "en": "Heritage Established",
+          "ar": "تأسيس الشركة في بغداد"
         }
       },
       {
-        "number": "35%",
+        "number": "10+",
         "label": {
-          "en": "Repeat Order Rate",
-          "ar": "زيادة في تكرار الطلبات"
+          "en": "European & Global Brands",
+          "ar": "وكالة عالمية وأوروبية"
         }
       },
       {
-        "number": "99.9%",
+        "number": "2",
         "label": {
-          "en": "Platform Uptime",
-          "ar": "استقرار وجاهزية النظام"
+          "en": "Languages (AR / EN)",
+          "ar": "لغات مدعومة (عربي / إنجليزي)"
+        }
+      },
+      {
+        "number": "100%",
+        "label": {
+          "en": "Responsive RTL/LTR UI",
+          "ar": "توافق كامل مع RTL/LTR"
         }
       }
     ]
