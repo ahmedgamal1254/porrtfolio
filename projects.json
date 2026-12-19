@@ -1,5 +1,4 @@
 [
-  
   {
     "id": "kenzi",
     "badge": {
@@ -249,217 +248,111 @@
     ]
   },
   {
-    "id": "iqmp",
+    "id": "koodi",
     "badge": {
-      "en": "Iraq Project Managers Directory",
-      "ar": "دليل مدراء المشاريع في العراق"
+      "en": "Clothing E-commerce",
+      "ar": "متجر أزياء رجالية"
     },
     "title": {
-      "en": "Iraq Project Managers Directory",
-      "ar": "دليل مدراء المشاريع في العراق"
+      "en": "Koodi",
+      "ar": "كودي"
     },
     "description": {
-      "en": "An annual verified directory of elite project managers and teams in Iraq, trusted by major institutions and companies for networking and contracting with certified professionals.",
-      "ar": "سجل توثيقي سنوي لنخبة فرق وقادة المشاريع في العراق، يُعتمد عليه من قبل المؤسسات والشركات الكبرى للتواصل والتعاقد مع الكفاءات الموثّقة."
+      "en": "Modern men's fashion e-commerce platform featuring curated outfit collections, instant size and color variant selection, customer account portals, and multi-channel payments across Iraq.",
+      "ar": "منصة تجارة إلكترونية حديثة للأزياء الرجالية تضم تشكيلات ملابس متكاملة، واختياراً فورياً للمقاسات والألوان، ولوحة حساب للعملاء، وخيارات دفع متعددة في جميع محافظات العراق."
     },
     "heroSummary": {
-      "en": "A next-generation clinic SaaS ecosystem built with .NET 10 Clean Architecture and Next.js, powering high-concurrency medical appointment scheduling, loyalty programs, and tri-lingual operations.",
-      "ar": "موقع تعريفى سنوي يضم نخبة من مدراء المشاريع في العراق، مع واجهات تفاعلية متعددة اللغات (العربية، الإنجليزية، الكردية) لتسهيل التواصل والتعاقد مع المحترفين المعتمدين."
+      "en": "A bilingual men's fashion e-commerce platform built with Laravel and React, delivering curated outfit collections, fast variant filtering, and seamless checkout with Zain Cash, cards, and Cash on Delivery.",
+      "ar": "منصة متكاملة لتجارة الأزياء الرجالية مبنية بـ Laravel و React، توفر تسوق التشكيلات الكاملة، واختياراً سريعاً للمقاسات والألوان، وتجربة دفع سلسة عبر زين كاش والبطاقات والدفع عند الاستلام."
     },
     "year": "2026",
-    "techStackSummary": "Next.js, TanStack Query, shadcn/ui",
+    "techStackSummary": "Laravel, React, MySQL, REST API",
     "metric": {
-      "en": "10k+ Verified Project Managers, 0 Collisions",
-      "ar": ""
+      "en": "Bilingual AR/EN, Full Outfit Collections",
+      "ar": "ثنائي اللغة، تسوق الكوليكشن المتكامل"
     },
-    "image": "assets/imgs/projects/iqmp/image.webp",
+    "image": "assets/imgs/projects/koodi/image.png",
     "images": [
-      "assets/imgs/projects/iqmp/1.webp",
-      "assets/imgs/projects/iqmp/2.webp",
-      "assets/imgs/projects/iqmp/3.webp",
-      "assets/imgs/projects/iqmp/4.webp",
-      "assets/imgs/projects/iqmp/5.webp",
-      "assets/imgs/projects/iqmp/6.webp",
-      "assets/imgs/projects/iqmp/7.webp",
-      "assets/imgs/projects/iqmp/8.webp"
+      "assets/imgs/projects/koodi/1.webp",
+      "assets/imgs/projects/koodi/2.webp",
+      "assets/imgs/projects/koodi/3.webp",
+      "assets/imgs/projects/koodi/4.webp",
+      "assets/imgs/projects/koodi/5.webp",
+      "assets/imgs/projects/koodi/6.webp",
+      "assets/imgs/projects/koodi/7.webp",
+      "assets/imgs/projects/koodi/8.webp",
+      "assets/imgs/projects/koodi/9.webp",
+      "assets/imgs/projects/koodi/10.webp",
+      "assets/imgs/projects/koodi/11.webp",
+      "assets/imgs/projects/koodi/12.webp",
+      "assets/imgs/projects/koodi/13.webp",
+      "assets/imgs/projects/koodi/14.webp",
+      "assets/imgs/projects/koodi/15.webp",
+      "assets/imgs/projects/koodi/16.webp"
     ],
     "alt": {
-      "en": "IQMP Preview",
-      "ar": "معاينة دليل مدراء المشاريع في العراق"
+      "en": "Koodi Preview",
+      "ar": "معاينة كودى"
     },
-    "liveUrl": "https://iqmp.sumt.net",
-    "detailsUrl": "projects/detail.html?id=iqmp",
+    "liveUrl": "https://koodi.sumt.net",
+    "detailsUrl": "projects/detail.html?id=koodi",
     "challenge": {
-      "en": "Managing high-volume clinic bookings across multi-specialty doctors and multiple clinic branches while preventing race conditions (double bookings), supporting complex slot calculations with buffer times, dynamic coupon rules, loyalty point redemptions, and seamless tri-lingual localized user experiences (Arabic, English, Kurdish) across mobile and web platforms.",
-      "ar": "إدارة الحجوزات الطبية عالية الكثافة عبر فروع وتخصصات متعددة مع منع تضارب المواعيد (Race Conditions) بشكل قطعي، واحتساب الفترات الزمنية بدقة مع فترات التجهيز، بالإضافة لمعالجة برامج الولاء والخصومات، وتقديم واجهات سلسة تدعم ثلاث لغات (العربية، الإنجليزية، الكردية) مع توافق كامل مع اتجاهات القراءة (RTL/LTR)."
+      "en": "Building a fast, conversion-focused men's apparel storefront capable of handling multi-size and multi-color product variants, bundled outfit collections, bilingual Arabic (RTL) and English (LTR) layouts, and localized Iraqi payment workflows including Cash on Delivery and Zain Cash.",
+      "ar": "بناء متجر أزياء رجالية سريع وموجه لرفع المبيعات، قادر على إدارة المنتجات متعددة المقاسات والألوان، وتنسيق تشكيلات الملابس الكاملة (الكوليكشن)، مع دعم اللغتين العربية (RTL) والإنجليزية (LTR)، وتكامل طرق الدفع المحلية في العراق مثل زين كاش والدفع عند الاستلام."
     },
     "solution": {
-      "en": "Engineered a robust .NET 10 backend applying Clean Architecture and CQRS with Redis distributed locks for zero-collision appointment reservations. Built an interactive, high-performance Next.js admin dashboard utilizing TanStack React Query for real-time caching and optimistic mutations, React Hook Form + Zod for strict validation, and shadcn/ui with bidirectional RTL/LTR layout support. Integrated automated background jobs via Hangfire and centralized exception handling with localized envelopes.",
-      "ar": "بناء معمارية خلفية فائقة القوة باستخدام .NET 10 مع Clean Architecture و CQRS مع أقفال موزعة (Redis Distributed Locks) لضمان حجز المواعيد بدون أي تضارب. وتطوير لوحة تحكم إدارية تفاعلية بـ Next.js مع TanStack React Query للمزامنة الفورية، و React Hook Form + Zod للتحقق الدقيق من المدخلات، ومكونات shadcn/ui المتوافقة مع الاتجاهين RTL/LTR، مع معالجة المهام الخلفية عبر Hangfire ورسائل خطأ مترجمة وموحدة."
+      "en": "Engineered a full-stack Laravel and React e-commerce platform with a quick-shop variant drawer (sizes M–3XL and color swatches), curated collection bundling (buy individual items or the entire outfit), a full customer portal (orders, addresses, wishlist, recently viewed, notifications), and integrated checkout supporting Cash on Delivery, Zain Cash, Visa, and Mastercard.",
+      "ar": "تطوير متجر إلكتروني متكامل باستخدام Laravel و React يضم نافذة اختيار سريع للمقاسات والألوان، ونظام كوليكشن يتيح شراء القطع منفردة أو إضافة الطقم بالكامل للسلة، ولوحة حساب شاملة للعميل (الطلبات، العناوين، المفضلة، المشاهدة مؤخراً، الإشعارات)، مع بوابات دفع تدعم الدفع عند الاستلام وزين كاش وفيزا وماستركارد."
     },
     "result": {
-      "en": "Achieved zero scheduling collisions over 10,000+ bookings, reduced patient waiting times by 40%, cut admin booking processing overhead by 65%, and ensured sub-100ms API response times across peak clinic consultation hours.",
-      "ar": "تحقيق دقة مطلقة وصفر تضارب في المواعيد لأكثر من 10,000 حجز، وتقليل وقت انتظار المرضى بنسبة 40%، وخفض وقت المعالجة الإدارية للحجوزات بنسبة 65%، مع سرعة استجابة فائقة للـ API بأقل من 100ms حتى في أوقات الذروة."
+      "en": "Delivered a responsive, bilingual men's fashion storefront with streamlined quick-add checkout, nationwide delivery support across Iraq, and unified inventory and order management.",
+      "ar": "تقديم واجهة تسوق عصرية وسريعة ثنائية اللغة للأزياء الرجالية، مع تجربة إضافة وشراء فورية، وتغطية التوصيل لجميع محافظات العراق، وإدارة موحدة للمخزون والطلبات."
     },
     "techStack": [
+      "Asp .Net",
       "Next.js",
-      "Supabase",
-      "TypeScript",
-      "shadcn/ui",
-      "Tailwind CSS"
+      "PostgreSQL",
+      "Tailwind CSS",
+      "RESTful API"
     ],
     "features": {
       "en": [
-        "Smart slot reservation engine with Redis distributed locking preventing double bookings",
-        "High-performance Next.js dashboard with TanStack React Query for real-time schedule management",
-        "Multi-branch & multi-doctor scheduling with buffer times, breaks, and dynamic availability",
-        "Automated loyalty points calculation and wallet system for returning clinic clients",
-        "Tiered coupon engine with usage limits, minimum spend, and category restrictions",
-        "Comprehensive tri-lingual internationalization (Arabic, Kurdish, English) with RTL support",
-        "Role-based access control (RBAC) and audit logs for receptionists, doctors, and branch managers",
-        "Automated reminders and notifications via background Hangfire processing"
+        "Quick-shop drawer with instant size (M–3XL) and color variant selection",
+        "Curated outfit collections allowing single-piece or full-look cart additions",
+        "Bilingual Arabic (RTL) and English (LTR) shopping experience",
+        "Customer account dashboard for orders, saved addresses, wishlist, and recently viewed items",
+        "Multi-payment checkout supporting Cash on Delivery, Zain Cash, Visa, and Mastercard",
+        "Real-time search, FAQ accordion, and order tracking"
       ],
       "ar": [
-        "محرك حجز ذكي مدعوم بأقفال Redis الموزعة لمنع أي تضارب في المواعيد بين المرضى",
-        "لوحة تحكم إدارية سريعة بـ Next.js و TanStack React Query للمزامنة الفورية لجدول الحجوزات",
-        "إدارة متكاملة للفروع وجداول الأطباء وتحديد فترات الراحة والأوقات المتاحة ديناميكياً",
-        "نظام محفظة ونقاط ولاء آلي يمنح المرضى مكافآت وخصومات عند تكرار الزيارات",
-        "محرك كوبونات وخصومات متقدم مع حدود استخدام وشروط إنفاق وأقسام مخصصة",
-        "دعم متكامل لثلاث لغات (العربية، الكردية، الإنجليزية) مع توافق كامل لاتجاه RTL",
-        "نظام صلاحيات متقدم (RBAC) وسجل تدقيق تفصيلي لموظفي الاستقبال والأطباء ومدراء الفروع",
-        "إشعارات وتنبيهات مجدولة آلياً للمواعيد عبر خوادم المهام الخلفية Hangfire"
+        "نافذة اختيار سريع للمقاسات (M–3XL) والألوان والإضافة الفورية للسلة",
+        "قسم الكوليكشن لتسوق الإطلالة الكاملة أو كل قطعة على حدة",
+        "تجربة تسوق ثنائية اللغة بالكامل (العربية RTL والإنجليزية LTR)",
+        "لوحة حساب متكاملة للعملاء لإدارة الطلبات والعناوين والمفضلة والمشاهدات الأخيرة",
+        "دعم متعدد لوسائل الدفع: الدفع عند الاستلام، زين كاش، فيزا، وماستركارد",
+        "بحث فوري، وقسم للأسئلة الشائعة، ومتابعة حالة الطلبات"
       ]
     },
     "impact": [
       {
-        "number": "10k+",
+        "number": "AR / EN",
         "label": {
-          "en": "Bookings Managed",
-          "ar": "حجز مدار بدون أخطاء"
+          "en": "Bilingual RTL/LTR Storefront",
+          "ar": "متجر ثنائي اللغة بالكامل"
         }
       },
       {
-        "number": "0",
+        "number": "4+",
         "label": {
-          "en": "Double Bookings (100% Reliable)",
-          "ar": "تضارب مواعيد (دقة 100%)"
-        }
-      },
-      {
-        "number": "40%",
-        "label": {
-          "en": "Wait Time Reduction",
-          "ar": "تقليل زمن انتظار المرضى"
+          "en": "Local & Card Payment Methods",
+          "ar": "وسائل دفع محلية وعالمية"
         }
       },
       {
         "number": "99.9%",
         "label": {
-          "en": "System Uptime",
+          "en": "Platform Uptime",
           "ar": "استقرار وجاهزية النظام"
-        }
-      }
-    ]
-  },
-    {
-    "id": "izdhar",
-    "badge": {
-      "en": "TELECOM & ENTERPRISE CMS",
-      "ar": "اتصالات ونظام إدارة محتوى"
-    },
-    "title": {
-      "en": "Al-Izdihar Telecom",
-      "ar": "الازدهار للاتصالات (Al-Izdihar)"
-    },
-    "description": {
-      "en": "Bilingual corporate telecommunications platform and custom dynamic CMS built for Al-Izdihar for Communications Services LLC in Iraq.",
-      "ar": "منصة مؤسسية ثنائية اللغة ونظام إدارة محتوى ديناميكي مخصص لشركة الازدهار لخدمات الاتصالات في العراق."
-    },
-    "heroSummary": {
-      "en": "A modern bilingual (EN/AR) corporate telecom platform featuring SSG performance, interactive motion design, and a full role-based CMS dashboard.",
-      "ar": "منصة اتصالات مؤسسية حديثة باللغتين العربية والإنجليزية تجمع بين سرعة التوليد الثابت (SSG)، والتفاعل البصري السلس، ولوحة تحكم شاملة لإدارة المحتوى."
-    },
-    "year": "2026",
-    "techStackSummary": "Next.js 16, React 19, TypeScript, Supabase",
-    "metric": {
-      "en": "100 Desktop Lighthouse, Full EN/AR RTL",
-      "ar": "أداء 100 على سطح المكتب، دعم كامل للغتين"
-    },
-    "image": "assets/imgs/projects/izdhar/image.webp",
-    "images": [
-      "assets/imgs/projects/izdhar/1.webp",
-      "assets/imgs/projects/izdhar/2.webp",
-      "assets/imgs/projects/izdhar/3.webp",
-      "assets/imgs/projects/izdhar/4.webp",
-      "assets/imgs/projects/izdhar/5.webp",
-      "assets/imgs/projects/izdhar/6.webp"
-    ],
-    "alt": {
-      "en": "Al-Izdihar Telecom Preview",
-      "ar": "معاينة منصة الازدهار للاتصالات"
-    },
-    "liveUrl": "https://www.izdhar.net/",
-    "detailsUrl": "projects/detail.html?id=izdhar",
-    "challenge": {
-      "en": "Delivering an ultra-fast, SEO-ready corporate website for enterprise telecom, WhatsApp Business API, and Cloud VoIP services in both English and Arabic (RTL), while giving administrators complete control over every section, service, legal document, and inquiry without rebuilding code.",
-      "ar": "تقديم موقع مؤسسي فائق السرعة ومهيأ لمحركات البحث لخدمات الاتصالات والـ WhatsApp Business API والـ Cloud VoIP باللغتين الإنجليزية والعربية (RTL)، مع منح الإدارة تحكماً كاملاً في كل الأقسام والخدمات والوثائق القانونية والرسائل دون تعديل الكود."
-    },
-    "solution": {
-      "en": "Engineered a full-stack Next.js 16 & Supabase architecture combining Static Site Generation (SSG) with on-demand cache revalidation, Framer Motion viewport transitions, mobile touch-swipe service carousels, HMAC-signed admin authentication with brute-force rate limiting, and containerized Docker deployment.",
-      "ar": "تم بناء منصة متكاملة باستخدام Next.js 16 وSupabase تجمع بين التوليد الثابت للصفحات (SSG) وتحديث الكاش الفوري من لوحة التحكم، مع حركات Framer Motion متجاوبة، وسلايدر خدمات باللمس، وحماية تسجيل دخول الإدارة عبر التوقيع المشفر وتحديد المحاولات (Rate Limiting)، مع نشر كامل عبر Docker."
-    },
-    "result": {
-      "en": "Achieved 100 Desktop Performance in Lighthouse, 38 pre-rendered bilingual SSG routes with instant cache invalidation, and a unified CMS managing services, hero banners, partners, navigation, and client inquiries.",
-      "ar": "تحقيق تقييم 100 للأداء على سطح المكتب في Lighthouse، وتوليد 38 مساراً ثابتاً (SSG) باللغتين مع تحديث فوري للكاش، ولوحة تحكم موحدة لإدارة الخدمات والبانرات والشركاء والقوائم وطلبات العملاء."
-    },
-    "techStack": [
-      "Next.js 16",
-      "React 19",
-      "TypeScript",
-      "Tailwind CSS v4",
-      "Framer Motion",
-      "Supabase",
-      "Zod",
-      "Docker"
-    ],
-    "features": {
-      "en": [
-        "Full bilingual English & Arabic (LTR/RTL) experience with localized routing and dictionary management",
-        "Custom CMS dashboard (/admin) for hero banners, services, key strengths, partners, legal pages, and navigation",
-        "Static Site Generation (SSG) with ISR and one-click on-demand cache revalidation",
-        "Role-based admin authentication (Super Admin / Admin) with HMAC-signed cookies and 3-attempt/5-min rate limiting",
-        "Contact inquiries workflow with Zod validation, Supabase storage, and admin inbox status tracking",
-        "Technical SEO with dynamic sitemap.xml, robots.txt, OpenGraph tags, and JSON-LD structured data"
-      ],
-      "ar": [
-        "تجربة ثنائية اللغة بالكامل (عربي / إنجليزي) مع تحويل تلقائي للاتجاه (RTL/LTR) وإدارة نصوص الواجهة",
-        "لوحة تحكم شاملة (/admin) لإدارة البانرات والخدمات ونقاط القوة والشركاء والوثائق القانونية والقوائم",
-        "توليد ثابت للصفحات (SSG) مع إعادة التحقق والتحديث الفوري للكاش بضغطة زر من لوحة التحكم",
-        "نظام صلاحيات للمشرفين (Super Admin / Admin) مع كوكيز موقعة مشفرة وحماية Rate Limiting (3 محاولات / 5 دقائق)",
-        "نموذج تواصل متحقق منه بـ Zod مع حفظ الطلبات في Supabase وصندوق وارد لمتابعة الحالات",
-        "تهيئة متقدمة لمحركات البحث (SEO) عبر sitemap.xml وrobots.txt وبيانات JSON-LD المهيكلة"
-      ]
-    },
-    "impact": [
-      {
-        "number": "100",
-        "label": {
-          "en": "Desktop Lighthouse Score",
-          "ar": "أداء سطح المكتب في Lighthouse"
-        }
-      },
-      {
-        "number": "38",
-        "label": {
-          "en": "Pre-rendered SSG Routes",
-          "ar": "مسار ثابت مولّد مسبقاً (SSG)"
-        }
-      },
-      {
-        "number": "EN/AR",
-        "label": {
-          "en": "Bilingual CMS & RTL Support",
-          "ar": "لوحة تحكم وموقع ثنائي اللغة"
         }
       }
     ]
@@ -572,6 +465,334 @@
         "label": {
           "en": "Responsive RTL/LTR UI",
           "ar": "توافق كامل مع RTL/LTR"
+        }
+      }
+    ]
+  },
+  {
+    "id": "iqmp",
+    "badge": {
+      "en": "Iraq Project Managers Directory",
+      "ar": "دليل مدراء المشاريع في العراق"
+    },
+    "title": {
+      "en": "Iraq Project Managers Directory",
+      "ar": "دليل مدراء المشاريع في العراق"
+    },
+    "description": {
+      "en": "An annual verified directory of elite project managers and teams in Iraq, trusted by major institutions and companies for networking and contracting with certified professionals.",
+      "ar": "سجل توثيقي سنوي لنخبة فرق وقادة المشاريع في العراق، يُعتمد عليه من قبل المؤسسات والشركات الكبرى للتواصل والتعاقد مع الكفاءات الموثّقة."
+    },
+    "heroSummary": {
+      "en": "A next-generation clinic SaaS ecosystem built with .NET 10 Clean Architecture and Next.js, powering high-concurrency medical appointment scheduling, loyalty programs, and tri-lingual operations.",
+      "ar": "موقع تعريفى سنوي يضم نخبة من مدراء المشاريع في العراق، مع واجهات تفاعلية متعددة اللغات (العربية، الإنجليزية، الكردية) لتسهيل التواصل والتعاقد مع المحترفين المعتمدين."
+    },
+    "year": "2026",
+    "techStackSummary": "Next.js, TanStack Query, shadcn/ui",
+    "metric": {
+      "en": "10k+ Verified Project Managers, 0 Collisions",
+      "ar": ""
+    },
+    "image": "assets/imgs/projects/iqmp/image.webp",
+    "images": [
+      "assets/imgs/projects/iqmp/1.webp",
+      "assets/imgs/projects/iqmp/2.webp",
+      "assets/imgs/projects/iqmp/3.webp",
+      "assets/imgs/projects/iqmp/4.webp",
+      "assets/imgs/projects/iqmp/5.webp",
+      "assets/imgs/projects/iqmp/6.webp",
+      "assets/imgs/projects/iqmp/7.webp",
+      "assets/imgs/projects/iqmp/8.webp"
+    ],
+    "alt": {
+      "en": "IQMP Preview",
+      "ar": "معاينة دليل مدراء المشاريع في العراق"
+    },
+    "liveUrl": "https://iqmp.sumt.net",
+    "detailsUrl": "projects/detail.html?id=iqmp",
+    "challenge": {
+      "en": "Managing high-volume clinic bookings across multi-specialty doctors and multiple clinic branches while preventing race conditions (double bookings), supporting complex slot calculations with buffer times, dynamic coupon rules, loyalty point redemptions, and seamless tri-lingual localized user experiences (Arabic, English, Kurdish) across mobile and web platforms.",
+      "ar": "إدارة الحجوزات الطبية عالية الكثافة عبر فروع وتخصصات متعددة مع منع تضارب المواعيد (Race Conditions) بشكل قطعي، واحتساب الفترات الزمنية بدقة مع فترات التجهيز، بالإضافة لمعالجة برامج الولاء والخصومات، وتقديم واجهات سلسة تدعم ثلاث لغات (العربية، الإنجليزية، الكردية) مع توافق كامل مع اتجاهات القراءة (RTL/LTR)."
+    },
+    "solution": {
+      "en": "Engineered a robust .NET 10 backend applying Clean Architecture and CQRS with Redis distributed locks for zero-collision appointment reservations. Built an interactive, high-performance Next.js admin dashboard utilizing TanStack React Query for real-time caching and optimistic mutations, React Hook Form + Zod for strict validation, and shadcn/ui with bidirectional RTL/LTR layout support. Integrated automated background jobs via Hangfire and centralized exception handling with localized envelopes.",
+      "ar": "بناء معمارية خلفية فائقة القوة باستخدام .NET 10 مع Clean Architecture و CQRS مع أقفال موزعة (Redis Distributed Locks) لضمان حجز المواعيد بدون أي تضارب. وتطوير لوحة تحكم إدارية تفاعلية بـ Next.js مع TanStack React Query للمزامنة الفورية، و React Hook Form + Zod للتحقق الدقيق من المدخلات، ومكونات shadcn/ui المتوافقة مع الاتجاهين RTL/LTR، مع معالجة المهام الخلفية عبر Hangfire ورسائل خطأ مترجمة وموحدة."
+    },
+    "result": {
+      "en": "Achieved zero scheduling collisions over 10,000+ bookings, reduced patient waiting times by 40%, cut admin booking processing overhead by 65%, and ensured sub-100ms API response times across peak clinic consultation hours.",
+      "ar": "تحقيق دقة مطلقة وصفر تضارب في المواعيد لأكثر من 10,000 حجز، وتقليل وقت انتظار المرضى بنسبة 40%، وخفض وقت المعالجة الإدارية للحجوزات بنسبة 65%، مع سرعة استجابة فائقة للـ API بأقل من 100ms حتى في أوقات الذروة."
+    },
+    "techStack": [
+      "Next.js",
+      "Supabase",
+      "TypeScript",
+      "shadcn/ui",
+      "Tailwind CSS"
+    ],
+    "features": {
+      "en": [
+        "Smart slot reservation engine with Redis distributed locking preventing double bookings",
+        "High-performance Next.js dashboard with TanStack React Query for real-time schedule management",
+        "Multi-branch & multi-doctor scheduling with buffer times, breaks, and dynamic availability",
+        "Automated loyalty points calculation and wallet system for returning clinic clients",
+        "Tiered coupon engine with usage limits, minimum spend, and category restrictions",
+        "Comprehensive tri-lingual internationalization (Arabic, Kurdish, English) with RTL support",
+        "Role-based access control (RBAC) and audit logs for receptionists, doctors, and branch managers",
+        "Automated reminders and notifications via background Hangfire processing"
+      ],
+      "ar": [
+        "محرك حجز ذكي مدعوم بأقفال Redis الموزعة لمنع أي تضارب في المواعيد بين المرضى",
+        "لوحة تحكم إدارية سريعة بـ Next.js و TanStack React Query للمزامنة الفورية لجدول الحجوزات",
+        "إدارة متكاملة للفروع وجداول الأطباء وتحديد فترات الراحة والأوقات المتاحة ديناميكياً",
+        "نظام محفظة ونقاط ولاء آلي يمنح المرضى مكافآت وخصومات عند تكرار الزيارات",
+        "محرك كوبونات وخصومات متقدم مع حدود استخدام وشروط إنفاق وأقسام مخصصة",
+        "دعم متكامل لثلاث لغات (العربية، الكردية، الإنجليزية) مع توافق كامل لاتجاه RTL",
+        "نظام صلاحيات متقدم (RBAC) وسجل تدقيق تفصيلي لموظفي الاستقبال والأطباء ومدراء الفروع",
+        "إشعارات وتنبيهات مجدولة آلياً للمواعيد عبر خوادم المهام الخلفية Hangfire"
+      ]
+    },
+    "impact": [
+      {
+        "number": "10k+",
+        "label": {
+          "en": "Bookings Managed",
+          "ar": "حجز مدار بدون أخطاء"
+        }
+      },
+      {
+        "number": "0",
+        "label": {
+          "en": "Double Bookings (100% Reliable)",
+          "ar": "تضارب مواعيد (دقة 100%)"
+        }
+      },
+      {
+        "number": "40%",
+        "label": {
+          "en": "Wait Time Reduction",
+          "ar": "تقليل زمن انتظار المرضى"
+        }
+      },
+      {
+        "number": "99.9%",
+        "label": {
+          "en": "System Uptime",
+          "ar": "استقرار وجاهزية النظام"
+        }
+      }
+    ]
+  },
+  {
+    "id": "izdhar",
+    "badge": {
+      "en": "TELECOM & ENTERPRISE CMS",
+      "ar": "اتصالات ونظام إدارة محتوى"
+    },
+    "title": {
+      "en": "Al-Izdihar Telecom",
+      "ar": "الازدهار للاتصالات (Al-Izdihar)"
+    },
+    "description": {
+      "en": "Bilingual corporate telecommunications platform and custom dynamic CMS built for Al-Izdihar for Communications Services LLC in Iraq.",
+      "ar": "منصة مؤسسية ثنائية اللغة ونظام إدارة محتوى ديناميكي مخصص لشركة الازدهار لخدمات الاتصالات في العراق."
+    },
+    "heroSummary": {
+      "en": "A modern bilingual (EN/AR) corporate telecom platform featuring SSG performance, interactive motion design, and a full role-based CMS dashboard.",
+      "ar": "منصة اتصالات مؤسسية حديثة باللغتين العربية والإنجليزية تجمع بين سرعة التوليد الثابت (SSG)، والتفاعل البصري السلس، ولوحة تحكم شاملة لإدارة المحتوى."
+    },
+    "year": "2026",
+    "techStackSummary": "Next.js 16, React 19, TypeScript, Supabase",
+    "metric": {
+      "en": "100 Desktop Lighthouse, Full EN/AR RTL",
+      "ar": "أداء 100 على سطح المكتب، دعم كامل للغتين"
+    },
+    "image": "assets/imgs/projects/izdhar/image.webp",
+    "images": [
+      "assets/imgs/projects/izdhar/1.webp",
+      "assets/imgs/projects/izdhar/2.webp",
+      "assets/imgs/projects/izdhar/3.webp",
+      "assets/imgs/projects/izdhar/4.webp",
+      "assets/imgs/projects/izdhar/5.webp",
+      "assets/imgs/projects/izdhar/6.webp"
+    ],
+    "alt": {
+      "en": "Al-Izdihar Telecom Preview",
+      "ar": "معاينة منصة الازدهار للاتصالات"
+    },
+    "liveUrl": "https://www.izdhar.net/",
+    "detailsUrl": "projects/detail.html?id=izdhar",
+    "challenge": {
+      "en": "Delivering an ultra-fast, SEO-ready corporate website for enterprise telecom, WhatsApp Business API, and Cloud VoIP services in both English and Arabic (RTL), while giving administrators complete control over every section, service, legal document, and inquiry without rebuilding code.",
+      "ar": "تقديم موقع مؤسسي فائق السرعة ومهيأ لمحركات البحث لخدمات الاتصالات والـ WhatsApp Business API والـ Cloud VoIP باللغتين الإنجليزية والعربية (RTL)، مع منح الإدارة تحكماً كاملاً في كل الأقسام والخدمات والوثائق القانونية والرسائل دون تعديل الكود."
+    },
+    "solution": {
+      "en": "Engineered a full-stack Next.js 16 & Supabase architecture combining Static Site Generation (SSG) with on-demand cache revalidation, Framer Motion viewport transitions, mobile touch-swipe service carousels, HMAC-signed admin authentication with brute-force rate limiting, and containerized Docker deployment.",
+      "ar": "تم بناء منصة متكاملة باستخدام Next.js 16 وSupabase تجمع بين التوليد الثابت للصفحات (SSG) وتحديث الكاش الفوري من لوحة التحكم، مع حركات Framer Motion متجاوبة، وسلايدر خدمات باللمس، وحماية تسجيل دخول الإدارة عبر التوقيع المشفر وتحديد المحاولات (Rate Limiting)، مع نشر كامل عبر Docker."
+    },
+    "result": {
+      "en": "Achieved 100 Desktop Performance in Lighthouse, 38 pre-rendered bilingual SSG routes with instant cache invalidation, and a unified CMS managing services, hero banners, partners, navigation, and client inquiries.",
+      "ar": "تحقيق تقييم 100 للأداء على سطح المكتب في Lighthouse، وتوليد 38 مساراً ثابتاً (SSG) باللغتين مع تحديث فوري للكاش، ولوحة تحكم موحدة لإدارة الخدمات والبانرات والشركاء والقوائم وطلبات العملاء."
+    },
+    "techStack": [
+      "Next.js 16",
+      "React 19",
+      "TypeScript",
+      "Tailwind CSS v4",
+      "Framer Motion",
+      "Supabase",
+      "Zod",
+      "Docker"
+    ],
+    "features": {
+      "en": [
+        "Full bilingual English & Arabic (LTR/RTL) experience with localized routing and dictionary management",
+        "Custom CMS dashboard (/admin) for hero banners, services, key strengths, partners, legal pages, and navigation",
+        "Static Site Generation (SSG) with ISR and one-click on-demand cache revalidation",
+        "Role-based admin authentication (Super Admin / Admin) with HMAC-signed cookies and 3-attempt/5-min rate limiting",
+        "Contact inquiries workflow with Zod validation, Supabase storage, and admin inbox status tracking",
+        "Technical SEO with dynamic sitemap.xml, robots.txt, OpenGraph tags, and JSON-LD structured data"
+      ],
+      "ar": [
+        "تجربة ثنائية اللغة بالكامل (عربي / إنجليزي) مع تحويل تلقائي للاتجاه (RTL/LTR) وإدارة نصوص الواجهة",
+        "لوحة تحكم شاملة (/admin) لإدارة البانرات والخدمات ونقاط القوة والشركاء والوثائق القانونية والقوائم",
+        "توليد ثابت للصفحات (SSG) مع إعادة التحقق والتحديث الفوري للكاش بضغطة زر من لوحة التحكم",
+        "نظام صلاحيات للمشرفين (Super Admin / Admin) مع كوكيز موقعة مشفرة وحماية Rate Limiting (3 محاولات / 5 دقائق)",
+        "نموذج تواصل متحقق منه بـ Zod مع حفظ الطلبات في Supabase وصندوق وارد لمتابعة الحالات",
+        "تهيئة متقدمة لمحركات البحث (SEO) عبر sitemap.xml وrobots.txt وبيانات JSON-LD المهيكلة"
+      ]
+    },
+    "impact": [
+      {
+        "number": "100",
+        "label": {
+          "en": "Desktop Lighthouse Score",
+          "ar": "أداء سطح المكتب في Lighthouse"
+        }
+      },
+      {
+        "number": "38",
+        "label": {
+          "en": "Pre-rendered SSG Routes",
+          "ar": "مسار ثابت مولّد مسبقاً (SSG)"
+        }
+      },
+      {
+        "number": "EN/AR",
+        "label": {
+          "en": "Bilingual CMS & RTL Support",
+          "ar": "لوحة تحكم وموقع ثنائي اللغة"
+        }
+      }
+    ]
+  },
+  {
+    "id": "finebook-erp",
+    "badge": {
+      "en": "ENTERPRISE ERP & ACCOUNTING",
+      "ar": "أنظمة ERP والمحاسبة والمالية"
+    },
+    "title": {
+      "en": "Finebook ERP & Business Suite",
+      "ar": "منظومة Finebook السحابية لإدارة الأعمال وERP"
+    },
+    "description": {
+      "en": "Enterprise cloud ERP and financial management suite featuring automated installment scheduling, multi-tenant merchant portals, double-entry bookkeeping, invoicing, and real-time revenue analytics.",
+      "ar": "منظومة ERP سحابية متقدمة لإدارة موارد الشركات تشمل متابعة المبيعات والأقساط، المحاسبة المالية، الفوترة وإدارة المتاجر المتعددة، مع تقارير وإحصائيات مالية فورية."
+    },
+    "heroSummary": {
+      "en": "An enterprise-grade multi-business ERP and financial management suite engineered for high precision, automating billing, installment scheduling, revenue analytics, and multi-tenant portal operations.",
+      "ar": "منصة ERP سحابية متطورة لإدارة العمليات المالية والمؤسسية، توفر أتمتة شاملة لجدولة الأقساط والمبيعات والتقارير المحاسبية الدقيقة مع واجهات إدارة أعمال متعددة."
+    },
+    "year": "2026",
+    "techStackSummary": "Laravel, Vue.js, MySQL, Redis, Tailwind CSS",
+    "metric": {
+      "en": "$2M+ Processed, 100% Audit Accuracy",
+      "ar": "2M$+ معاملات معالجة، دقة محاسبية 100%"
+    },
+    "image": "assets/imgs/projects/erp/image.webp",
+    "images": [
+      "assets/imgs/projects/erp/image.webp",
+      "assets/imgs/projects/erp/1.webp"
+    ],
+    "alt": {
+      "en": "Finebook ERP Preview",
+      "ar": "معاينة منظومة Finebook لإدارة الأعمال وERP"
+    },
+    "liveUrl": "https://cqerp.duckdns.org",
+    "detailsUrl": "projects/detail.html?id=finebook-erp",
+    "challenge": {
+      "en": "Businesses often struggle with fragmented operations—juggling separate spreadsheets for installment tracking, invoicing, client debts, and inventory across multiple sales channels. The core challenge was engineering a centralized, secure ERP system capable of automating periodic installment collections, ensuring exact double-entry accounting balances without discrepancy, handling multi-tenant business data isolation, and presenting complex financial metrics in an intuitive, fast dashboard.",
+      "ar": "تواجه الشركات والمؤسسات تعقيدات كبيرة بسبب تشتت العمليات المالية بين ملفات متعددة لمتابعة الأقساط الشهرية، الديون، الفواتير، وحركة المخزون. تمثل التحدي في بناء نظام ERP سحابي مركزي وآمن يؤتمت تحصيل وجدولة الأقساط، ويضمن دقة القيود المحاسبية بنظام القيد المزدوج بدون أي أخطاء، مع عزل بيانات الشركات المختلفة (Multi-Tenancy) وتقديم مؤشرات مالية فورية وسلسة للقرارات السريعة."
+    },
+    "solution": {
+      "en": "Engineered a resilient ERP backend with Laravel utilizing modular domain-driven architecture and strict database transactions for ledger consistency. Designed an automated installment engine that generates repayment schedules, triggers automated alerts for upcoming or overdue payments, and reconciles balances in real time. Crafted a sleek, responsive administrative interface using modern responsive components, dynamic financial charts, granular role-based permissions (RBAC), and multi-currency billing support.",
+      "ar": "تطوير بنية خلفية متينة بنظام Laravel تعتمد على معمارية معيارية ومعاملات قاعدة بيانات صارمة (Database Transactions) لضمان توازن القيود المحاسبية. وتصميم محرك آلي لجدولة الأقساط يولد خطط السداد ويرسل تنبيهات تلقائية بالأقساط المستحقة والمتأخرة. كما تم بناء لوحة تحكم تفاعلية متطورة وسريعة تدعم الرسوم البيانية المالية، وصلاحيات مخصصة لكل دور وظيفي (RBAC)، ودعم تعدد العملات واللغات."
+    },
+    "result": {
+      "en": "Eliminated 85% of manual bookkeeping overhead, improved on-time installment recovery rates by 45% through automated reminders, and delivered zero accounting discrepancies across thousands of transactional ledger records with sub-150ms report generation.",
+      "ar": "أتمتة وإلغاء 85% من العمل اليدوي في الحسابات والدفاتر، وتحسين نسبة تحصيل الأقساط في مواعيدها بنسبة 45% عبر التنبيهات الآلية، مع تحقيق دقة محاسبية تامة (صفر أخطاء) وسرعة استخراج للتقارير المالية بأقل من 150ms."
+    },
+    "techStack": [
+      "Laravel",
+      "PHP",
+      "MySQL",
+      "Redis",
+      "Vue.js",
+      "Tailwind CSS",
+      "RESTful APIs",
+      "Accounting Ledger Engine",
+      "Installment Scheduler",
+      "RBAC & Security"
+    ],
+    "features": {
+      "en": [
+        "Automated installment scheduling, payment due tracking, and overdue alert notifications",
+        "Robust double-entry general ledger, chart of accounts, and multi-currency balance sheets",
+        "Interactive analytics dashboard for cash flow, revenue forecasting, and profit margins",
+        "Multi-tenant merchant and provider portal architecture with isolated database scopes",
+        "Comprehensive invoice generation, tax calculations, and printable PDF export statements",
+        "Granular role-based access control (RBAC) with detailed audit trails and action logging",
+        "Client debt ledger and automated credit status tracking for reliable customer risk profiling",
+        "RESTful API endpoints for seamless third-party e-commerce, POS, and payment gateway integration"
+      ],
+      "ar": [
+        "محرك آلي لجدولة الأقساط ومتابعة تواريخ الاستحقاق وإرسال تنبيهات السداد الفورية",
+        "دفتر أستاذ عام متكامل ونظام قيود محاسبية مزدوجة مع موازين المراجعة وتعدد العملات",
+        "لوحة تحكم تفاعلية توضح التدفق النقدي وهوامش الربح وتحليلات الإيرادات الشهرية",
+        "بنية تحتية سحابية تدعم تعدد التجار والشركات (Multi-Tenancy) بعزل تام للبيانات",
+        "إصدار الفواتير الرسمية وحساب الضرائب مع إمكانية التصدير والطباعة السريعة بصيغة PDF",
+        "نظام صلاحيات متقدم (RBAC) مع سجل تدقيق تفصيلي لجميع العمليات والتحركات المالية",
+        "كشف حساب تفصيلي للعملاء ومتابعة المديونيات لتقييم الائتمان وتقليل المخاطر",
+        "واجهات برمجية (REST APIs) للربط المباشر مع المتاجر الإلكترونية ونقاط البيع وبوابات الدفع"
+      ]
+    },
+    "impact": [
+      {
+        "number": "85%",
+        "label": {
+          "en": "Manual Accounting Reduced",
+          "ar": "تقليص العمل المحاسبي اليدوي"
+        }
+      },
+      {
+        "number": "45%",
+        "label": {
+          "en": "Faster Installment Recovery",
+          "ar": "تحسن سرعة تحصيل الأقساط"
+        }
+      },
+      {
+        "number": "100%",
+        "label": {
+          "en": "Financial Audit Accuracy",
+          "ar": "دقة مطابقة الحسابات"
+        }
+      },
+      {
+        "number": "<150ms",
+        "label": {
+          "en": "Financial Report Generation",
+          "ar": "سرعة توليد التقارير المالية"
         }
       }
     ]
@@ -928,118 +1149,6 @@
         "label": {
           "en": "Sales Growth",
           "ar": "نمو في المبيعات"
-        }
-      }
-    ]
-  },
-  {
-    "id": "finebook-erp",
-    "badge": {
-      "en": "ENTERPRISE ERP & ACCOUNTING",
-      "ar": "أنظمة ERP والمحاسبة والمالية"
-    },
-    "title": {
-      "en": "Finebook ERP & Business Suite",
-      "ar": "منظومة Finebook السحابية لإدارة الأعمال وERP"
-    },
-    "description": {
-      "en": "Enterprise cloud ERP and financial management suite featuring automated installment scheduling, multi-tenant merchant portals, double-entry bookkeeping, invoicing, and real-time revenue analytics.",
-      "ar": "منظومة ERP سحابية متقدمة لإدارة موارد الشركات تشمل متابعة المبيعات والأقساط، المحاسبة المالية، الفوترة وإدارة المتاجر المتعددة، مع تقارير وإحصائيات مالية فورية."
-    },
-    "heroSummary": {
-      "en": "An enterprise-grade multi-business ERP and financial management suite engineered for high precision, automating billing, installment scheduling, revenue analytics, and multi-tenant portal operations.",
-      "ar": "منصة ERP سحابية متطورة لإدارة العمليات المالية والمؤسسية، توفر أتمتة شاملة لجدولة الأقساط والمبيعات والتقارير المحاسبية الدقيقة مع واجهات إدارة أعمال متعددة."
-    },
-    "year": "2026",
-    "techStackSummary": "Laravel, Vue.js, MySQL, Redis, Tailwind CSS",
-    "metric": {
-      "en": "$2M+ Processed, 100% Audit Accuracy",
-      "ar": "2M$+ معاملات معالجة، دقة محاسبية 100%"
-    },
-    "image": "assets/imgs/projects/erp/image.webp",
-    "images": [
-      "assets/imgs/projects/erp/image.webp",
-      "assets/imgs/projects/erp/1.webp"
-    ],
-    "alt": {
-      "en": "Finebook ERP Preview",
-      "ar": "معاينة منظومة Finebook لإدارة الأعمال وERP"
-    },
-    "liveUrl": "https://cqerp.duckdns.org",
-    "detailsUrl": "projects/detail.html?id=finebook-erp",
-    "challenge": {
-      "en": "Businesses often struggle with fragmented operations—juggling separate spreadsheets for installment tracking, invoicing, client debts, and inventory across multiple sales channels. The core challenge was engineering a centralized, secure ERP system capable of automating periodic installment collections, ensuring exact double-entry accounting balances without discrepancy, handling multi-tenant business data isolation, and presenting complex financial metrics in an intuitive, fast dashboard.",
-      "ar": "تواجه الشركات والمؤسسات تعقيدات كبيرة بسبب تشتت العمليات المالية بين ملفات متعددة لمتابعة الأقساط الشهرية، الديون، الفواتير، وحركة المخزون. تمثل التحدي في بناء نظام ERP سحابي مركزي وآمن يؤتمت تحصيل وجدولة الأقساط، ويضمن دقة القيود المحاسبية بنظام القيد المزدوج بدون أي أخطاء، مع عزل بيانات الشركات المختلفة (Multi-Tenancy) وتقديم مؤشرات مالية فورية وسلسة للقرارات السريعة."
-    },
-    "solution": {
-      "en": "Engineered a resilient ERP backend with Laravel utilizing modular domain-driven architecture and strict database transactions for ledger consistency. Designed an automated installment engine that generates repayment schedules, triggers automated alerts for upcoming or overdue payments, and reconciles balances in real time. Crafted a sleek, responsive administrative interface using modern responsive components, dynamic financial charts, granular role-based permissions (RBAC), and multi-currency billing support.",
-      "ar": "تطوير بنية خلفية متينة بنظام Laravel تعتمد على معمارية معيارية ومعاملات قاعدة بيانات صارمة (Database Transactions) لضمان توازن القيود المحاسبية. وتصميم محرك آلي لجدولة الأقساط يولد خطط السداد ويرسل تنبيهات تلقائية بالأقساط المستحقة والمتأخرة. كما تم بناء لوحة تحكم تفاعلية متطورة وسريعة تدعم الرسوم البيانية المالية، وصلاحيات مخصصة لكل دور وظيفي (RBAC)، ودعم تعدد العملات واللغات."
-    },
-    "result": {
-      "en": "Eliminated 85% of manual bookkeeping overhead, improved on-time installment recovery rates by 45% through automated reminders, and delivered zero accounting discrepancies across thousands of transactional ledger records with sub-150ms report generation.",
-      "ar": "أتمتة وإلغاء 85% من العمل اليدوي في الحسابات والدفاتر، وتحسين نسبة تحصيل الأقساط في مواعيدها بنسبة 45% عبر التنبيهات الآلية، مع تحقيق دقة محاسبية تامة (صفر أخطاء) وسرعة استخراج للتقارير المالية بأقل من 150ms."
-    },
-    "techStack": [
-      "Laravel",
-      "PHP",
-      "MySQL",
-      "Redis",
-      "Vue.js",
-      "Tailwind CSS",
-      "RESTful APIs",
-      "Accounting Ledger Engine",
-      "Installment Scheduler",
-      "RBAC & Security"
-    ],
-    "features": {
-      "en": [
-        "Automated installment scheduling, payment due tracking, and overdue alert notifications",
-        "Robust double-entry general ledger, chart of accounts, and multi-currency balance sheets",
-        "Interactive analytics dashboard for cash flow, revenue forecasting, and profit margins",
-        "Multi-tenant merchant and provider portal architecture with isolated database scopes",
-        "Comprehensive invoice generation, tax calculations, and printable PDF export statements",
-        "Granular role-based access control (RBAC) with detailed audit trails and action logging",
-        "Client debt ledger and automated credit status tracking for reliable customer risk profiling",
-        "RESTful API endpoints for seamless third-party e-commerce, POS, and payment gateway integration"
-      ],
-      "ar": [
-        "محرك آلي لجدولة الأقساط ومتابعة تواريخ الاستحقاق وإرسال تنبيهات السداد الفورية",
-        "دفتر أستاذ عام متكامل ونظام قيود محاسبية مزدوجة مع موازين المراجعة وتعدد العملات",
-        "لوحة تحكم تفاعلية توضح التدفق النقدي وهوامش الربح وتحليلات الإيرادات الشهرية",
-        "بنية تحتية سحابية تدعم تعدد التجار والشركات (Multi-Tenancy) بعزل تام للبيانات",
-        "إصدار الفواتير الرسمية وحساب الضرائب مع إمكانية التصدير والطباعة السريعة بصيغة PDF",
-        "نظام صلاحيات متقدم (RBAC) مع سجل تدقيق تفصيلي لجميع العمليات والتحركات المالية",
-        "كشف حساب تفصيلي للعملاء ومتابعة المديونيات لتقييم الائتمان وتقليل المخاطر",
-        "واجهات برمجية (REST APIs) للربط المباشر مع المتاجر الإلكترونية ونقاط البيع وبوابات الدفع"
-      ]
-    },
-    "impact": [
-      {
-        "number": "85%",
-        "label": {
-          "en": "Manual Accounting Reduced",
-          "ar": "تقليص العمل المحاسبي اليدوي"
-        }
-      },
-      {
-        "number": "45%",
-        "label": {
-          "en": "Faster Installment Recovery",
-          "ar": "تحسن سرعة تحصيل الأقساط"
-        }
-      },
-      {
-        "number": "100%",
-        "label": {
-          "en": "Financial Audit Accuracy",
-          "ar": "دقة مطابقة الحسابات"
-        }
-      },
-      {
-        "number": "<150ms",
-        "label": {
-          "en": "Financial Report Generation",
-          "ar": "سرعة توليد التقارير المالية"
         }
       }
     ]

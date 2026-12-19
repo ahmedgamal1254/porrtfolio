@@ -9,9 +9,6 @@
     <!-- Design System -->
     <link rel="stylesheet" href="assets/css/main.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.css"/>
-    
-    <!-- Icons -->
-    <script src="https://unpkg.com/lucide@latest"></script>
 </head>
 <body>
 
@@ -29,7 +26,14 @@
                 <a href="ar/index.html" class="lang-switch">AR</a>
                 <a href="#contact" class="btn btn-primary">Contact Us</a>
             </div>
-            
+            <div class="nav-mobile-actions">
+                <a href="ar/index.html" class="lang-switch mobile-lang-switch" aria-label="Switch to Arabic">AR</a>
+                <button type="button" class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
         </div>
     </nav>
 
@@ -45,16 +49,24 @@
             <div class="reveal hero-content">
                 <div class="hero-badge">
                     <i data-lucide="shield-check" size="16"></i>
-                    <span>Trusted by 50+ Businesses</span>
+                    <span>Full Stack Engineer · 3+ Years</span>
                 </div>
                 
                 <h1 class="hero-title">
-                    Build Digital Systems<span class="text-highlight"> That Scale</span>
+                    Build Digital Systems <span class="text-highlight">That Scale</span>
                 </h1>
                 
                 <p class="hero-subtitle">
-                    I create powerful, scalable digital solutions that handle millions of users without breaking a sweat. 
+                    I design and build production web applications, scalable REST APIs, and business platforms—from e-commerce and LMS ecosystems to clinic booking and ERP systems—focused on clean architecture, security, and real business impact.
                 </p>
+
+                <div class="hero-stack">
+                    <span>Laravel</span>
+                    <span>ASP.NET Core</span>
+                    <span>Next.js</span>
+                    <span>React</span>
+                    <span>TypeScript</span>
+                </div>
                 
                 
                 
@@ -63,7 +75,7 @@
                         <i data-lucide="calendar" size="20"></i>
                         Get a Free Consultation
                     </a>
-                    <a href="#case-studies" class="btn btn-secondary btn-lg">
+                    <a href="#projects" class="btn btn-secondary btn-lg">
                         <i data-lucide="arrow-right" size="20"></i>
                         View My Work
                     </a>
@@ -77,12 +89,12 @@
         <div class="container">
             <div class="grid-auto">
                 <div class="reveal">
-                    <h2 class="section-title" style="text-align: left; margin-bottom: 2rem;">The Architect Behind Your Systems</h2>
-                    <p style="color: var(--text-muted); line-height: 1.8; margin-bottom: 2rem;">
-                        I am Ahmed Gamal, a technical consultant and systems engineer dedicated to helping business owners escape manual chaos through automation. 
+                    <h2 class="section-title" style="text-align: left; margin-bottom: 2rem;">Engineering Systems Built to Scale</h2>
+                    <p style="color: var(--text-muted); line-height: 1.8; margin-bottom: 1.5rem;">
+                        I'm Ahmed Gamal, a Full Stack &amp; Systems Engineer with 3+ years of experience building production web applications, scalable APIs, and business automation platforms.
                     </p>
-                    <p style="color: var(--text-muted); line-height: 1.8; margin-bottom: 2.5rem;">
-                        Unlike traditional developers who focus on aesthetics alone, I prioritize **business logic, security, and scalability.** My goal is to ensure that your digital infrastructure is an asset that generates revenue, not a liability that requires constant maintenance.
+                    <p style="color: var(--text-muted); line-height: 1.8; margin-bottom: 0;">
+                        I focus on <strong>clean architecture, security, and real-world performance</strong>—turning complex workflows across e-commerce, healthcare, education, and ERP into reliable digital products that support business growth.
                     </p>
                 </div>
                 <div class="reveal stats-grid">
@@ -461,15 +473,15 @@
     </section>
 
     <!-- WhatsApp Floating Button -->
-    <a href="https://wa.me/201091536978" class="whatsapp-float" target="_blank" title="Chat with me on WhatsApp">
-        <i data-lucide="message-circle" size="32"></i>
+    <a href="https://wa.me/201091536978" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Chat with me on WhatsApp" title="Chat with me on WhatsApp">
+        <i data-lucide="message-circle" size="28"></i>
     </a>
 
     <footer class="site-footer">
         <div class="container">
             <div class="footer-grid">
                 <div class="footer-brand">
-                    <div class="logo">AhmedGamal</div>
+                    <div class="logo">Ahmed Gamal</div>
                     <p>Transforming complex business challenges into high-performance digital solutions. Specialized in E-Learning, Marketplaces, and Multi-Role Systems.</p>
                 </div>
                 <div>
@@ -484,50 +496,26 @@
                 <div>
                     <h4 class="footer-heading">Company</h4>
                     <ul class="footer-links">
-                        <li><a href="#case-studies">Case Studies</a></li>
+                        <li><a href="#projects">Projects</a></li>
                         <li><a href="#contact">Contact Me</a></li>
-                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#contact">Privacy Policy</a></li>
                     </ul>
                 </div>
                 <div>
                     <h4 class="footer-heading">Connect</h4>
                     <div class="footer-social">
-                        <a href="https://linkedin.com/in/ahmed-gamal-1b212621b" target="_blank" title="LinkedIn"><i data-lucide="linkedin" size="24"></i></a>
-                        <a href="https://github.com/ahmedgamal1254" target="_blank" title="GitHub"><i data-lucide="github" size="24"></i></a>
-                        <a href="https://wa.me/201091536978" target="_blank" title="WhatsApp"><i data-lucide="message-circle" size="24"></i></a>
+                        <a href="https://linkedin.com/in/ahmed-gamal-1b212621b" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn"><i data-lucide="linkedin" size="24"></i></a>
+                        <a href="https://github.com/ahmedgamal1254" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub"><i data-lucide="github" size="24"></i></a>
+                        <a href="https://wa.me/201091536978" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" title="WhatsApp"><i data-lucide="message-circle" size="24"></i></a>
                     </div>
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>© 2024 Ahmed Gamal. Built for Business Success.</p>
+                <p>© 2026 Ahmed Gamal. Built for Business Success.</p>
                 <p>Designed with Excellence</p>
             </div>
         </div>
     </footer>
-
-    <!-- Mobile Bottom Navigation -->
-    <nav class="mobile-bottom-nav">
-        <a href="#services" class="mobile-nav-item">
-            <i data-lucide="user"></i>
-            <span>About Us</span>
-        </a>
-        <a href="#services" class="mobile-nav-item">
-            <i data-lucide="grid-3x3"></i>
-            <span>Services</span>
-        </a>
-        <a href="#case-studies" class="mobile-nav-item">
-            <i data-lucide="layout"></i>
-            <span>Projects</span>
-        </a>
-        <a href="#process" class="mobile-nav-item">
-            <i data-lucide="zap"></i>
-            <span>Process</span>
-        </a>
-        <a href="#contact" class="mobile-nav-item">
-            <i data-lucide="send"></i>
-            <span>Contact</span>
-        </a>
-    </nav>
 
     <!-- Scripts -->
     <script src="https://unpkg.com/lucide@0.418.0"></script>

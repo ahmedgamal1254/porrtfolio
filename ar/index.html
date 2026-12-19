@@ -11,9 +11,6 @@
     <!-- Design System -->
     <link rel="stylesheet" href="../assets/css/main.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.css" />
-
-    <!-- Icons -->
-    <script src="https://unpkg.com/lucide@latest"></script>
 </head>
 
 <body>
@@ -32,7 +29,14 @@
                 <a href="../index.html" class="lang-switch">EN</a>
                 <a href="#contact" class="btn btn-primary">تواصل معي</a>
             </div>
-
+            <div class="nav-mobile-actions">
+                <a href="../index.html" class="lang-switch mobile-lang-switch" aria-label="Switch to English">EN</a>
+                <button type="button" class="menu-toggle" id="menuToggle" aria-label="فتح قائمة التنقل" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
         </div>
     </nav>
 
@@ -49,7 +53,7 @@
             <div class="reveal hero-content">
                 <div class="hero-badge">
                     <i data-lucide="shield-check" size="16"></i>
-                    <span>موثوق من قبل 50+ عميل</span>
+                    <span>مهندس برمجيات وويب · خبرة +3 سنوات</span>
                 </div>
 
                 <h1 class="hero-title">
@@ -57,15 +61,23 @@
                 </h1>
 
                 <p class="hero-subtitle">
-                    أبني حلول رقمية قوية وقابلة للتوسع تتعامل مع ملايين المستخدمين دون أي مشاكل.
+                    أصمّم وأطوّر تطبيقات ويب إنتاجية، وواجهات برمجة (APIs)، ومنصات أعمال متكاملة—من المتاجر الإلكترونية والمنصات التعليمية إلى أنظمة العيادات وERP—بتركيز على المعمارية النظيفة، الأمان، والأداء الفعلي.
                 </p>
+
+                <div class="hero-stack">
+                    <span>Laravel</span>
+                    <span>ASP.NET Core</span>
+                    <span>Next.js</span>
+                    <span>React</span>
+                    <span>TypeScript</span>
+                </div>
 
                 <div class="btn-group">
                     <a href="#contact" class="btn btn-primary btn-lg">
                         <i data-lucide="calendar" size="20"></i>
                         احصل على استشارة مجانية
                     </a>
-                    <a href="#case-studies" class="btn btn-secondary btn-lg">
+                    <a href="#projects" class="btn btn-secondary btn-lg">
                         <i data-lucide="arrow-right" size="20"></i>
                         مشاهدة أعمالي
                     </a>
@@ -79,16 +91,12 @@
         <div class="container">
             <div class="grid-auto">
                 <div class="reveal">
-                    <h2 class="section-title" style="text-align: right; margin-bottom: 2rem;">مهندس الأنظمة الذي يقف خلف
-                        نجاحك</h2>
-                    <p style="color: var(--text-muted); line-height: 1.8; margin-bottom: 2rem;">
-                        أنا أحمد جمال، مستشار تقني ومهندس أنظمة مخصص لمساعدة أصحاب الأعمال على التخلص من فوضى العمل
-                        اليدوي من خلال الأتمتة الذكية.
+                    <h2 class="section-title" style="text-align: right; margin-bottom: 2rem;">هندسة أنظمة رقمية قابلة للتوسع</h2>
+                    <p style="color: var(--text-muted); line-height: 1.8; margin-bottom: 1.5rem;">
+                        أنا أحمد جمال، مهندس برمجيات وتطوير ويب (Full Stack) بخبرة تتجاوز 3 سنوات في بناء تطبيقات الويب الإنتاجية، وواجهات البرمجة (APIs)، ومنصات أتمتة الأعمال.
                     </p>
-                    <p style="color: var(--text-muted); line-height: 1.8; margin-bottom: 2.5rem;">
-                        على عكس المطورين التقليديين الذين يركزون على المظهر فقط، أضع **منطق العمل، الأمان، وقابلية
-                        التوسع** كأولوية قصوى. هدفي هو ضمان أن تكون بنيتك التحتية الرقمية أصلاً يدر الأرباح، وليس عبئاً
-                        يتطلب صيانة مستمرة.
+                    <p style="color: var(--text-muted); line-height: 1.8; margin-bottom: 0;">
+                        أركز في عملي على <strong>المعمارية النظيفة، الأمان، والأداء الفعلي</strong>—لتحويل العمليات المعقدة في التجارة الإلكترونية، العيادات، التعليم، وأنظمة ERP إلى منتجات رقمية موثوقة تدعم نمو أعمالك.
                     </p>
                 </div>
                 <div class="reveal stats-grid">
@@ -99,7 +107,7 @@
                             </div>
                             <span class="stats-chip">خبرة موثوقة</span>
                         </div>
-                        <div class="stats-number">5+</div>
+                        <div class="stats-number">3+</div>
                         <div class="stats-label">سنوات خبرة</div>
                     </div>
                     <div class="stats-card">
@@ -109,7 +117,7 @@
                             </div>
                             <span class="stats-chip">إنجاز عالي</span>
                         </div>
-                        <div class="stats-number">50+</div>
+                        <div class="stats-number">20+</div>
                         <div class="stats-label">مشروع منجز</div>
                     </div>
                     <div class="stats-card">
@@ -483,8 +491,8 @@
     </section>
 
     <!-- WhatsApp Floating Button -->
-    <a href="https://wa.me/201091536978" class="whatsapp-float" target="_blank" title="تحدث معي على واتساب">
-        <i data-lucide="message-circle" size="32"></i>
+    <a href="https://wa.me/201091536978" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="تحدث معي على واتساب" title="تحدث معي على واتساب">
+        <i data-lucide="message-circle" size="28"></i>
     </a>
 
     <footer class="site-footer">
@@ -507,54 +515,29 @@
                 <div>
                     <h4 class="footer-heading">الروابط</h4>
                     <ul class="footer-links">
-                        <li><a href="#case-studies">مشاريعنا</a></li>
+                        <li><a href="#projects">مشاريعي</a></li>
                         <li><a href="#contact">تواصل معي</a></li>
-                        <li><a href="#">سياسة الخصوصية</a></li>
+                        <li><a href="#contact">سياسة الخصوصية</a></li>
                     </ul>
                 </div>
                 <div>
                     <h4 class="footer-heading">تواصل</h4>
                     <div class="footer-social">
-                        <a href="https://linkedin.com/in/ahmed-gamal-1b212621b" target="_blank" title="LinkedIn"><i
+                        <a href="https://linkedin.com/in/ahmed-gamal-1b212621b" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn"><i
                                 data-lucide="linkedin" size="24"></i></a>
-                        <a href="https://github.com/ahmedgamal1254" target="_blank" title="GitHub"><i
+                        <a href="https://github.com/ahmedgamal1254" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub"><i
                                 data-lucide="github" size="24"></i></a>
-                        <a href="https://wa.me/201091536978" target="_blank" title="WhatsApp"><i
+                        <a href="https://wa.me/201091536978" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" title="WhatsApp"><i
                                 data-lucide="message-circle" size="24"></i></a>
                     </div>
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>© 2024 أحمد جمال. بني للنجاح المستمر.</p>
+                <p>© 2026 أحمد جمال. بني للنجاح المستمر.</p>
                 <p>صمم بامتياز</p>
             </div>
         </div>
     </footer>
-
-    <!-- Mobile Bottom Navigation -->
-    <nav class="mobile-bottom-nav">
-
-        <a href="#about_us" class="mobile-nav-item">
-            <i data-lucide="user"></i>
-            <span>عنا</span>
-        </a>
-        <a href="#services" class="mobile-nav-item">
-            <i data-lucide="grid-3x3"></i>
-            <span>الخدمات</span>
-        </a>
-        <a href="#case-studies" class="mobile-nav-item">
-            <i data-lucide="layout"></i>
-            <span>المشاريع</span>
-        </a>
-        <a href="#process" class="mobile-nav-item">
-            <i data-lucide="zap"></i>
-            <span>العملية</span>
-        </a>
-        <a href="#contact" class="mobile-nav-item">
-            <i data-lucide="send"></i>
-            <span>تواصل</span>
-        </a>
-    </nav>
 
     <!-- Scripts -->
     <script src="https://unpkg.com/lucide@0.418.0"></script>

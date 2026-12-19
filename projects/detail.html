@@ -318,7 +318,7 @@
         <div class="container nav-content">
             <div class="logo"><a href="../index.html" id="logoLink">Ahmed Gamal</a></div>
             <div class="nav-links" id="navLinks">
-                <a href="../index.html#case-studies" id="navProjectsLink">Projects</a>
+                <a href="../index.html#projects" id="navProjectsLink">Projects</a>
                 <a href="../index.html#services" id="navServicesLink">Services</a>
                 <button id="langToggleBtn" class="lang-btn" type="button" title="Switch Language">
                     <i data-lucide="globe" size="16"></i>
@@ -326,11 +326,11 @@
                 </button>
                 <a href="../index.html#contact" id="navContactBtn" class="btn btn-primary">Contact Us</a>
             </div>
-            <div class="menu-toggle" id="menuToggle">
+            <button type="button" class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false">
                 <span></span>
                 <span></span>
                 <span></span>
-            </div>
+            </button>
         </div>
     </nav>
 
@@ -338,7 +338,7 @@
     <header class="project-hero">
         <div class="container">
             <div class="reveal">
-                <a href="../index.html#case-studies" class="back-link" id="heroBackLink">
+                <a href="../index.html#projects" class="back-link" id="heroBackLink">
                     <i data-lucide="arrow-left" id="backArrowIcon" size="18"></i>
                     <span id="backLinkText">Back to Projects</span>
                 </a>
@@ -467,7 +467,7 @@
                     <i data-lucide="arrow-left" id="prevNavIcon"></i>
                     <span id="prevProjectText">Previous Project</span>
                 </a>
-                <a href="../index.html#case-studies" id="allProjectsCenterLink" class="btn btn-secondary" style="padding: 0.5rem 1.2rem; font-size: 0.9rem;">
+                <a href="../index.html#projects" id="allProjectsCenterLink" class="btn btn-secondary" style="padding: 0.5rem 1.2rem; font-size: 0.9rem;">
                     <i data-lucide="grid-3x3" size="16"></i> <span id="allProjectsText">All Projects</span>
                 </a>
                 <a href="#" id="nextProjectLink">
@@ -517,16 +517,16 @@
                 const isAr = (lang === 'ar');
                 document.getElementById('langBtnText').textContent = isAr ? 'English' : 'العربية';
                 document.getElementById('logoLink').href = isAr ? '../ar/index.html' : '../index.html';
-                document.getElementById('navProjectsLink').href = isAr ? '../ar/index.html#case-studies' : '../index.html#case-studies';
+                document.getElementById('navProjectsLink').href = isAr ? '../ar/index.html#projects' : '../index.html#projects';
                 document.getElementById('navProjectsLink').textContent = isAr ? 'المشاريع' : 'Projects';
                 document.getElementById('navServicesLink').href = isAr ? '../ar/index.html#services' : '../index.html#services';
                 document.getElementById('navServicesLink').textContent = isAr ? 'الخدمات' : 'Services';
                 document.getElementById('navContactBtn').href = isAr ? '../ar/index.html#contact' : '../index.html#contact';
                 document.getElementById('navContactBtn').textContent = isAr ? 'تواصل معي' : 'Contact Us';
 
-                document.getElementById('heroBackLink').href = isAr ? '../ar/index.html#case-studies' : '../index.html#case-studies';
+                document.getElementById('heroBackLink').href = isAr ? '../ar/index.html#projects' : '../index.html#projects';
                 document.getElementById('backLinkText').textContent = isAr ? 'العودة للمشاريع' : 'Back to Projects';
-                document.getElementById('allProjectsCenterLink').href = isAr ? '../ar/index.html#case-studies' : '../index.html#case-studies';
+                document.getElementById('allProjectsCenterLink').href = isAr ? '../ar/index.html#projects' : '../index.html#projects';
                 document.getElementById('allProjectsText').textContent = isAr ? 'كافة المشاريع' : 'All Projects';
 
                 // Change back button arrow icon direction in RTL
