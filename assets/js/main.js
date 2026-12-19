@@ -1,19 +1,45 @@
 document.addEventListener('DOMContentLoaded', () => {
-    // Reveal animations on scroll
-    const reveal = () => {
-        const reveals = document.querySelectorAll('.reveal');
-        reveals.forEach(el => {
-            const windowHeight = window.innerHeight;
-            const elementTop = el.getBoundingClientRect().top;
-            const elementVisible = 150;
-            if (elementTop < windowHeight - elementVisible) {
-                el.classList.add('active');
-            }
+    // Scroll reveal animations (IntersectionObserver, runs once, staggered siblings)
+    const prefersReducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let revealObserver = null;
+
+    const assignStaggerDelays = (container) => {
+        const items = container.querySelectorAll('.reveal');
+        items.forEach((el, idx) => {
+            const delay = Math.min(idx % 6, 5) * 65;
+            el.style.setProperty('--reveal-delay', `${delay}ms`);
         });
     };
 
-    window.addEventListener('scroll', reveal);
-    reveal(); // Run once on load
+    document.querySelectorAll('.projects-grid, .service-cards-grid, .process-timeline, .stats-grid, .why-cards-stack').forEach(assignStaggerDelays);
+
+    const observeReveals = (root = document) => {
+        const elements = root.querySelectorAll('.reveal:not(.active)');
+        if (!elements.length) return;
+
+        if (prefersReducedMotion || !('IntersectionObserver' in window)) {
+            elements.forEach(el => el.classList.add('active'));
+            return;
+        }
+
+        if (!revealObserver) {
+            revealObserver = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('active');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, {
+                threshold: 0.1,
+                rootMargin: '0px 0px -40px 0px'
+            });
+        }
+
+        elements.forEach(el => revealObserver.observe(el));
+    };
+
+    observeReveals();
 
     // Dynamic Projects Loader from projects.json
     const loadAndRenderProjects = async () => {
@@ -179,21 +205,20 @@ document.addEventListener('DOMContentLoaded', () => {
             window.lucide.createIcons();
         }
 
-        // Trigger reveal animation for newly created cards
-        reveal();
+        // Trigger staggered reveal animation for newly created cards
+        assignStaggerDelays(grid);
+        observeReveals(grid);
     };
 
     loadAndRenderProjects();
 
     // Header scroll effect
     const header = document.querySelector('nav');
-    window.addEventListener('scroll', () => {
-        if (window.scrollY > 50) {
-            header.classList.add('scrolled');
-        } else {
-            header.classList.remove('scrolled');
-        }
-    });
+    if (header) {
+        window.addEventListener('scroll', () => {
+            header.classList.toggle('scrolled', window.scrollY > 50);
+        }, { passive: true });
+    }
 
     // Contact Form to WhatsApp logic
     const contactForm = document.getElementById('contact-form');
